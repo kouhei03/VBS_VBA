@@ -6,6 +6,8 @@
 
 ```bash
 python3 XML/01_Web・API・フィード・メタデータ（1〜50）/read_xml.py
+python3 XML/01_Web・API・フィード・メタデータ（1〜50）/read_xml.py --format json
+python3 XML/01_Web・API・フィード・メタデータ（1〜50）/read_xml.py --tag title --tag endpoint
 python3 XML/01_Web・API・フィード・メタデータ（1〜50）/read_xml.py "XML/01_Web・API・フィード・メタデータ（1〜50）/005_Webサービス（SOAP）の仕様・エンドポイント・入出力型を定義するWSDLファイル/item.xml"
 ```
 
