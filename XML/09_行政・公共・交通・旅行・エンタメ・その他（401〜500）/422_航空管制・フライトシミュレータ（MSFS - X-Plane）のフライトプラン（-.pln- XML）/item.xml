@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MSFS_X_Plane_pln_XML xmlns="urn:example:xml-service:422" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>422-09-422</serviceId><title>航空管制・フライトシミュレータ（MSFS - X-Plane）のフライトプラン（-.pln- XML）</title><category>行政・公共・交通・旅行・エンタメ・その他（401〜500）</category><section>09</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>航空管制・フライトシミュレータ（MSFS - X-Plane）のフライトプラン（-.pln- XML）</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>航空管制・フライトシミュレータ（MSFS - X-Plane）のフライトプラン（-.pln- XML）</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/msfs_x_plane_pln_xml"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>msfs_x_plane_pln_xml-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</MSFS_X_Plane_pln_XML>

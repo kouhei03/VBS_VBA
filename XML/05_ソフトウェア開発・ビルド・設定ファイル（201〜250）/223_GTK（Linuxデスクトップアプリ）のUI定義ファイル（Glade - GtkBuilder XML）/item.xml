@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GTK_Linux_UI_Glade_GtkBuilder_XML xmlns="urn:example:xml-service:223" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>223-05-223</serviceId><title>GTK（Linuxデスクトップアプリ）のUI定義ファイル（Glade - GtkBuilder XML）</title><category>ソフトウェア開発・ビルド・設定ファイル（201〜250）</category><section>05</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>GTK（Linuxデスクトップアプリ）のUI定義ファイル（Glade - GtkBuilder XML）</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>GTK（Linuxデスクトップアプリ）のUI定義ファイル（Glade - GtkBuilder XML）</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/gtk_linux_ui_glade_gtkbuilder_xml"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>gtk_linux_ui_glade_gtkbuilder_xml-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</GTK_Linux_UI_Glade_GtkBuilder_XML>

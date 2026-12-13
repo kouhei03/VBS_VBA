@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EDI_GS1_XML xmlns="urn:example:xml-service:352" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>352-08-352</serviceId><title>国際標準の流通EDIであるGS1 XML（発注・出荷案内・請求メッセージ）</title><category>流通・小売・物流・製造・EC（351〜400）</category><section>08</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>国際標準の流通EDIであるGS1 XML（発注・出荷案内・請求メッセージ）</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>国際標準の流通EDIであるGS1 XML（発注・出荷案内・請求メッセージ）</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/edi_gs1_xml"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>edi_gs1_xml-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</EDI_GS1_XML>

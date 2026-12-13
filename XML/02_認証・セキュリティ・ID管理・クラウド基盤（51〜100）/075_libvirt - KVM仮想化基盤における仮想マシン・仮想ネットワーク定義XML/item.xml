@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<libvirt xmlns="urn:libvirt:service:1.0" type="kvm">
+  <metadata><title>libvirt - KVM仮想化基盤における仮想マシン・仮想ネットワーク定義XML</title><format>domain-and-network</format></metadata>
+  <domain type="kvm">
+    <name>sample-vm</name><uuid>11111111-2222-3333-4444-555555555555</uuid>
+    <memory unit="MiB">2048</memory><currentMemory unit="MiB">2048</currentMemory><vcpu placement="static">2</vcpu>
+    <os><type arch="x86_64" machine="pc-i440fx">hvm</type><boot dev="hd"/></os>
+    <features><acpi/><apic/></features>
+    <devices>
+      <disk type="file" device="disk"><driver name="qemu" type="qcow2"/><source file="/var/lib/libvirt/images/sample-vm.qcow2"/><target dev="vda" bus="virtio"/></disk>
+      <interface type="network"><mac address="52:54:00:12:34:56"/><source network="sample-network"/><model type="virtio"/></interface>
+      <graphics type="vnc" port="-1" autoport="yes" listen="127.0.0.1"/>
+    </devices>
+  </domain>
+  <network>
+    <name>sample-network</name><uuid>aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee</uuid>
+    <forward mode="nat"/><bridge name="virbr-sample" stp="on" delay="0"/>
+    <ip address="192.168.122.1" netmask="255.255.255.0"><dhcp><range start="192.168.122.100" end="192.168.122.200"/></dhcp></ip>
+  </network>
+</libvirt>

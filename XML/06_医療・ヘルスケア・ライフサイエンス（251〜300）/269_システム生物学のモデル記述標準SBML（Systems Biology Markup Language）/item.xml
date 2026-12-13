@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SBML_Systems_Biology_Markup_Language xmlns="urn:example:xml-service:269" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>269-06-269</serviceId><title>システム生物学のモデル記述標準SBML（Systems Biology Markup Language）</title><category>医療・ヘルスケア・ライフサイエンス（251〜300）</category><section>06</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>システム生物学のモデル記述標準SBML（Systems Biology Markup Language）</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>システム生物学のモデル記述標準SBML（Systems Biology Markup Language）</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/sbml_systems_biology_markup_language"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>sbml_systems_biology_markup_language-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</SBML_Systems_Biology_Markup_Language>

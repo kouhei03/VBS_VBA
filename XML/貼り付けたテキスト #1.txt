@@ -1,0 +1,526 @@
+### 1. Web・API・フィード・メタデータ（1〜50）
+
+1. ブログやニュースサイトの更新情報を配信するRSSフィード（RSS 2.0）
+2. ニュース・メディア・ポッドキャストの標準配信フォーマットであるAtomフィード
+3. 検索エンジン（Google・Bing等）にサイト内のURL構造を伝えるXMLサイトマップ（`sitemap.xml`）
+4. レガシーな企業間システム連携で使われるSOAP APIの電文フォーマット
+5. Webサービス（SOAP）の仕様・エンドポイント・入出力型を定義するWSDLファイル
+6. 企業間（B2B）の受発注・請求データの標準規格であるebXML
+7. REST APIにおけるXML形式レスポンス（`application/xml`）の返却
+8. 昔の非同期通信（Ajax）における `XMLHttpRequest` でのデータ受け渡し
+9. ブラウザの検索バーに独自サイト内検索を追加するOpenSearch定義ファイル
+10. Webアプリケーションのキャッシュやクロスドメイン通信制御を行う `crossdomain.xml`
+11. Windows / IE系タイルやライブタイル設定を記述する `browserconfig.xml`
+12. ポッドキャスト（Apple Podcasts / Spotify等）の番組・エピソード情報配信XML
+13. 動画サイト・ニュースサイト専用の拡張XMLサイトマップ（Video / News Sitemap）
+14. 多言語サイトのURL対応関係を検索エンジンに伝える `xhtml:link` 入りサイトマップ
+15. WebDAVプロトコルにおけるファイルプロパティ・ロック情報のXML通信
+16. CalDAV（カレンダー同期）やCardDAV（連絡先同期）のXMLデータ交換
+17. OData（Open Data Protocol）のAtomPub（XMLベース）データフィード
+18. Atom Publishing Protocol（AtomPub）によるブログ記事の遠隔投稿・編集
+19. XML-RPCを使ったWordPress等のリモート投稿・システム間呼び出し
+20. ソーシャルメディアやブログのトラックバック・Pingback通知のXML電文
+21. メタデータ収集プロトコルOAI-PMHによる学術リポジトリ間のデータ連携
+22. 図書館目録・書誌情報の標準フォーマットMARCXML
+23. Dublin CoreメタデータのXML表現によるデジタルアーカイブ管理
+24. ニュース配信社（共同通信・ロイター等）の記事交換規格NewsML
+25. スポーツ報道データの標準フォーマットSportsML
+26. イベント・スケジュール情報交換規格EventsML
+27. RSSリーダー・フィードアグリゲーターの購読リストインポート／エクスポート（OPML）
+28. アウトライナーツール（Workflowy・Dynalist等）の階層データ交換（OPML）
+29. ブラウザのブックマーク移行用XMLベースフォーマット
+30. Google Merchant Center（ショッピング広告）用の商品データフィードXML
+31. 求人検索エンジン（Indeed等）への求人情報一括連携XMLフィード
+32. 不動産ポータルサイトへの物件情報一括入稿XMLフォーマット
+33. 価格比較サイト・アフィリエイトASP向けの商品カタログXMLフィード
+34. 旅行比較サイト（スカイスキャナー・トリバゴ等）への空室・料金連携XML
+35. アプリストア・ソフトウェア配布サイト向けの更新情報フィード（Appcast XML）
+36. macOSアプリ自動更新フレームワークSparkleの更新配信XML
+37. CDNやリバースプロキシのキャッシュ制御・ルーティングルールXML定義
+38. API GatewayにおけるSOAP⇔REST変換時のXMLマッピング定義
+39. メッセージブローカー（IBM MQ / ActiveMQ等）で流れるXMLペイロード
+40. ESB（エンタープライズサービスバス）でのシステム間データ変換・ルーティング用XML
+41. EDI（電子データ交換）のインターネット標準AS2 / ebMSのXMLメッセージ
+42. XSLTを使ったXMLデータからHTML・PDF・別形式XMLへの動的変換サービス
+43. XQueryを使った大規模XMLデータベース（BaseX / eXist-db等）からの検索サービス
+44. XML Schema（XSD）を用いた外部システム受信データの厳密な型・必須項目バリデーション
+45. RELAX NGによる柔軟な文書構造定義とスキーマ検証
+46. Schematronを用いた業務ルールベースのXMLデータ整合性チェック
+47. Webサービスセキュリティ（WS-Security）におけるXML署名・暗号化電文
+48. XML Signature（XML-DSig）による電子文書の改ざん検知・署名付与
+49. XML Encryption（XML-Enc）による電文内特定タグのみの部分暗号化
+50. UDDI（Universal Description, Discovery and Integration）によるWebサービス検索登録
+
+### 2. 認証・セキュリティ・ID管理・クラウド基盤（51〜100）
+
+1. 企業向けシングルサインオン（SSO）の標準規格SAML 2.0の認証アサーション
+2. SAMLにおけるIdP（認証基盤）とSP（サービス側）のメタデータ交換XML（`metadata.xml`）
+3. Active Directory Federation Services（AD FS）のフェデレーションメタデータXML
+4. WS-Federationプロトコルにおけるセキュリティトークン発行・検証XML
+5. WS-Trustによるセキュリティトークンサービス（STS）とのXML通信
+6. アクセス制御ポリシー記述言語XACML（eXtensible Access Control Markup Language）
+7. 企業間IDプロビジョニング（ユーザー作成・削除連携）のSPML（Service Provisioning Markup Language）
+8. Microsoft Entra ID（旧Azure AD）のエンタープライズアプリ用SAML設定XMLインポート
+9. Okta / OneLogin / Auth0におけるSAML連携用メタデータXMLファイル
+10. 学術認証フェデレーション（学認 / eduGAIN）のエンティティメタデータXML
+11. 脆弱性情報データベース（NVD / JVN）のCVEデータ配信XMLフィード
+12. セキュリティ設定ベンチマーク・コンプライアンス監査のSCAP（XCCDF / OVAL）XML
+13. ネットワークスキャナ（Nmap等）のスキャン結果出力XML（`-oX`）
+14. 脆弱性診断ツール（OWASP ZAP / Burp Suite等）のレポート・セッション出力XML
+15. ウイルス対策ソフト・EDRの定義ファイル・ポリシー配布XML
+16. ファイアウォール・UTM機器の設定バックアップ・インポートXML（Palo Alto / FortiGate等）
+17. Windowsイベントログ（`.evtx`）のXMLビュー・監査ログエクスポート形式
+18. Sysmon（System Monitor）の監視ルール設定ファイル（`sysmonconfig.xml`）
+19. Windowsタスクスケジューラのタスク定義エクスポート／インポートXML
+20. Windowsグループポリシー（GPO）の設定レポート・バックアップXML
+21. Windows無人インストール応答ファイル（`unattend.xml` / `autounattend.xml`）
+22. Microsoft Intune / MDMにおけるカスタムOMA-URIプロファイル設定XML
+23. Apple MDM / Configuratorにおける構成プロファイル（`.mobileconfig` / Plist XML）
+24. VMware vSphere / ESXiの仮想マシン構成やOVF（Open Virtualization Format）記述子XML
+25. libvirt / KVM仮想化基盤における仮想マシン・仮想ネットワーク定義XML
+26. QEMU仮想マシンのデバイス構成・スナップショットメタデータXML
+27. Vagrant / Packer等の仮想マシンイメージメタデータ（OVF記述子）
+28. AWS S3 API（REST）のバケット一覧・オブジェクト一覧・エラー応答XML
+29. AWS CloudFormation / Elastic Beanstalkの一部レガシー設定やIAM SAMLプロバイダXML
+30. Azure Resource ManagerやStorage Service APIのXMLレスポンス
+31. Cisco IOS / NX-OSのNETCONF（Network Configuration Protocol）操作用XML電文
+32. Juniper Junos OSの機器設定管理・RPC通信XML
+33. YANGデータモデルに基づくネットワーク機器のXMLコンフィグ管理
+34. SNMPトラップや監視システム（Zabbix等）のホスト・テンプレートエクスポートXML
+35. Nagios / Icinga等の監視レポート・ステータス出力XML
+36. ロードバランサ（F5 BIG-IP等）の仮想サーバー・iRule構成バックアップXML
+37. 公開鍵基盤（PKI）におけるXKMS（XML Key Management Specification）電文
+38. サイバー脅威インテリジェンス共有の旧標準STIX 1.x / TAXII 1.xのXML形式
+39. SIEM（Splunk / QRadar等）へのWindowsイベント・監査ログXML取り込み
+40. データベース監査ログ・アクセス制御ログのXML形式アーカイブ
+41. DNSSECやレジストラ間通信（EPP: Extensible Provisioning Protocol）のドメイン登録XML
+42. Whois / RDAP移行期のドメインレジストリバッチ処理XML
+43. SSL/TLS証明書申請・管理システム間の自動発行API電文XML
+44. クラウドストレージ間のバックアップマニフェスト・チェックサム管理XML
+45. 災害復旧（DR）サイト切り替えオーケストレーションのRunbook定義XML
+46. サーバープロビジョニングツールにおけるハードウェア構成インベントリXML
+47. IPMI / iDRAC / iLO等のサーバー管理コントローラの構成プロファイルXML
+48. ストレージ装置（SAN / NAS）のLUN・ボリューム構成エクスポートXML
+49. スマートカード・ICカード認証システムの設定マニフェストXML
+50. ゼロトラスト認証基盤におけるデバイスポスチャ（端末状態）評価結果XML
+
+### 3. 文書作成・オフィス・出版・教育（101〜150）
+
+1. Microsoft Word文書（`.docx`）の内部構造（Office Open XML / OOXML）
+2. Microsoft Excelブック（`.xlsx`）のシート・セル・数式データ（OOXML）
+3. Microsoft PowerPointプレゼン資料（`.pptx`）のスライド・図形データ（OOXML）
+4. LibreOffice / OpenOfficeの標準文書形式ODF（`.odt`, `.ods`, `.odp`）
+5. 電子書籍の国際標準フォーマットEPUB（`.epub`）内のXHTML・OPF・NCXファイル
+6. Amazon Kindle向け電子書籍ビルド用ソース（OPF / NCX / XHTML）
+7. 視覚障害者向けデジタル録音図書・電子書籍の国際標準DAISY形式
+8. 技術文書・マニュアル作成のモジュール化標準規格DITA（Darwin Information Typing Architecture）
+9. ソフトウェア・ハードウェア技術マニュアル執筆の標準規格DocBook
+10. Adobe InDesignの組版データ交換フォーマットIDML（`.idml`）
+11. Adobe FrameMakerの構造化文書オーサリングXML
+12. DTP・商業印刷における自動組版（XML組版）用入稿データ
+13. 学術論文・ジャーナルの国際標準投稿・アーカイブ形式JATS（Journal Article Tag Suite）
+14. PubMed Central（PMC）に収録される医学・生命科学論文のフルテキストXML
+15. 特許庁への電子出願書類（明細書・特許請求の範囲・要約書）のXMLフォーマット
+16. 官報・法令データ提供システム（e-Gov法令検索等）の法令標準XML
+17. 議会議事録・公文書アーカイブの構造化XMLデータ
+18. 翻訳支援ツール（CATツール：Trados / MemoQ等）の翻訳メモリ標準TMX
+19. ソフトウェアやWebサイトの多言語翻訳データ交換標準XLIFF
+20. 専門用語集・グロッサリー交換の国際標準TBX（TermBase eXchange）
+21. eラーニング教材パッケージの標準規格SCORM（`imsmanifest.xml`）
+22. 次世代学習履歴・教材連携のIMS Common Cartridge（CC）マニフェストXML
+23. オンライン試験・問題バンクの標準規格IMS QTI（Question and Test Interoperability）
+24. 大学・教育機関間の成績証明書・履修データ交換規格PESC XML
+25. 教科書・デジタル教科書（学習者用デジタル教科書）の配信フォーマット
+26. 辞書・百科事典データの構造化管理（TEI: Text Encoding Initiative）
+27. 人文学・古典文学テキストのデジタルアーカイブ構築用TEI-XML
+28. 新聞社・出版社の記事データベース・組版連携XML
+29. カタログ・パンフレットの価格・スペック自動差し込み用XMLデータ
+30. 帳票作成ツール（SVF / Crystal Reports / JasperReports等）の帳票レイアウト定義XML（`.jrxml`等）
+31. Apache FOP（XSL-FO）を用いたXMLからの高品質PDF帳票自動生成
+32. 企業内の稟議書・申請書ワークフローシステムにおけるフォームデータ保存XML
+33. 契約書管理システム（CLM）における条項・メタデータ構造化XML
+34. 自治体・省庁のオープンデータカタログ（自治体標準オープンデータセット）XML
+35. 図書館システム（ILS）間の蔵書・貸出情報連携XML
+36. 美術館・博物館の収蔵品データベース交換規格LIDO（Lightweight Information Describing Objects）
+37. 企業の統合報告書・サステナビリティレポートのタクソノミ・構造化データ
+38. 取扱説明書・パーツリストの多言語一括パブリッシング用XML
+39. 資格試験のCBT（Computer Based Testing）問題定義・採点基準XML
+40. 学習管理システム（Moodle / Canvas等）のコースバックアップ・インポートXML
+41. 建築・不動産の重要事項説明書・契約書自動生成用XMLデータ
+42. ニュースレター・メールマガジンテンプレートの動的コンテンツ差し込みXML
+43. 企業の社内規定・マニュアルの差分管理・版管理用XML
+44. 音声合成（TTS）における発音・抑揚・ポーズ制御言語SSML（Speech Synthesis Markup Language）
+45. 音声対話システム（IVR・電話自動応答）のフロー制御言語VoiceXML（VXML）
+46. 対話型AI・チャットボットのシナリオ定義・ルール記述AIML（Artificial Intelligence Markup Language）
+47. 字幕・クローズドキャプションの標準規格TTML（Timed Text Markup Language）
+48. 動画配信（Netflix / YouTube等）の番組字幕・吹き替えテキスト入稿用IMSC1 / SMPTE-TT XML
+49. テレビ放送のデータ放送（BML: Broadcast Markup Language）コンテンツ
+50. デジタルサイネージの番組編成・再生スケジュール定義SMIL（Synchronized Multimedia Integration Language）
+
+### 4. 金融・会計・税務・決済（151〜200）
+
+1. 国際銀行間通信（SWIFT）の次世代電文標準ISO 20022（`pain.001`, `camt.053`等）XML
+2. 全銀システム（全国銀行データ通信システム）のXML電文（ZEDI / 金融EDI）
+3. SEPA（単一ユーロ決済圏）の口座振替・振込指示XMLフォーマット
+4. 企業の財務諸表・有価証券報告書（EDINET / SEC EDGAR）のXBRL形式
+5. 金融庁EDINETへの有価証券報告書・四半期報告書提出用XBRL / インラインXBRL（iXBRL）
+6. 国税庁e-Tax（電子申告・納税システム）の申告データファイル（`.xtx`）
+7. 地方税ポータルシステム（eLTAX）の電子申告・給与支払報告書XMLデータ
+8. 企業の年末調整控除申告書データ（国税庁ソフト出力のXMLファイル）
+9. 生命保険料控除証明書・地震保険料控除証明書の電子的控除証明書XML
+10. 住宅ローン控除証明書の電子交付XMLデータ
+11. ふるさと納税の寄附金受領証明書（マイナポータル連携用）XMLデータ
+12. 医療費通知データ（マイナポータル等から取得する医療費控除用XML）
+13. 欧州・国際標準の電子インボイス規格Peppol BIS Billing（UBL 2.1 XML）
+14. 日本版Peppol（JP PINT）準拠のデジタルインボイス送受信XML
+15. 国際商取引・サプライチェーンの標準ビジネス文書OASIS UBL（Universal Business Language）
+16. 金融デリバティブ取引の標準データ形式FpML（Financial products Markup Language）
+17. 証券取引・アルゴリズム取引のFIXプロトコルXML表現（FIXML）
+18. 証券市場の市場データ・注文情報配信FAST / FIXML
+19. 保険業界の契約・請求・保険金支払いデータ標準ACORD XML
+20. クレジットカード決済ゲートウェイ（Authorize.Net / CyberSource等）のXML API電文
+21. オンラインバンキングの入出金明細ダウンロード（OFX: Open Financial Exchange 2.x XML）
+22. 会計ソフト（freee / マネーフォワード / 弥生等）への仕訳・銀行明細インポートXML
+23. 企業の資金管理システム（TMS）と銀行間のマルチバンクレポートXML
+24. 貿易金融（信用状・船荷証券等）の電子化プラットフォーム（Bolero / essDOCS）XML
+25. 税関輸出入申告（NACCS）のシステム間連携XML電文
+26. 国際的な税務情報自動交換（CRS / FATCA）の報告用XMLフォーマット
+27. 多国籍企業の国別報告書（CbCR: Country-by-Country Reporting）提出用XML
+28. マネーロンダリング対策（AML）の疑わしい取引届出（STR）電子報告XML
+29. 暗号資産交換業者のトラベルルール（送金人・受取人情報通知）IVMS101 XML表現
+30. 投資信託の基準価額・ポートフォリオ構成データの運用会社間連携XML
+31. リース・クレジット会社の審査申込・契約情報連携XML
+32. 信用情報機関（CIC / JICC等）への照会・登録バッチ電文XML
+33. 企業の連結決算システムにおける子会社財務データ収集XML
+34. 給与計算システムから銀行振込データ・住民税納付データへの連携XML
+35. 請求書発行クラウドからERP・販売管理システムへの売上仕訳連携XML
+36. 経費精算システムにおけるクレジットカード利用明細取り込みXML
+37. 株式・債券のコーポレートアクション（配当・株式分割）通知ISO 20022 XML
+38. 不動産鑑定評価・担保評価データの金融機関向け連携XML
+39. 住宅金融支援機構（フラット35等）の融資申込・実行データ連携XML
+40. 公共料金・自治体税金のコンビニ収納・口座振替結果通知XML
+41. 企業のBCP（事業継続計画）における代替決済ルートのテスト電文XML
+42. ファクタリング・売掛債権売買プラットフォームの請求情報連携XML
+43. クラウドファンディング・ソーシャルレンディングの投資家向け年間取引報告書XML
+44. 確定拠出年金（iDeCo / 企業型DC）の加入者異動・掛金データ連携XML
+45. 生命保険・損害保険の代理店システムと保険会社ホスト間の見積・申込XML
+46. 自動車自賠責保険の共同システム照会・証明書発行XML電文
+47. 少額短期保険の契約管理・請求データ連携XML
+48. 監査法人による電子監査調書・財務データ分析用Audit Data Standards XML
+49. 企業の予算編成システムと会計システム間の予算実績データ連携XML
+50. 決済代行会社（PSP）の売上確定・チャージバック通知Webhook（XML形式）
+
+### 5. ソフトウェア開発・ビルド・設定ファイル（201〜250）
+
+1. JavaビルドツールApache Mavenのプロジェクト設定ファイル（`pom.xml`）
+2. Apache Antのビルドスクリプト（`build.xml`）
+3. .NET / C# / Visual Studioのプロジェクトファイル（`.csproj`, `.vbproj`, `.vcxproj`）
+4. MSBuildのビルド定義・ターゲットファイル（`.targets`, `.props`）
+5. Androidアプリのアプリ構成・権限・画面定義ファイル（`AndroidManifest.xml`）
+6. AndroidアプリのUIレイアウト・リソース定義XML（`activity_main.xml`, `strings.xml`, `colors.xml`）
+7. Androidのベクターアイコン定義（VectorDrawable XML）
+8. Javaサーブレット・Jakarta EEのデプロイメント記述子（`web.xml`）
+9. Spring Framework（レガシー／XMLベース構成）のBean定義ファイル（`applicationContext.xml`）
+10. MyBatis（Java SQLマッパー）のSQL文・結果マッピング定義XML
+11. Hibernate（Java ORM）のエンティティマッピング定義（`.hbm.xml`）
+12. Log4j 2 / Logback（Javaロギングライブラリ）のログ出力設定ファイル（`log4j2.xml`, `logback.xml`）
+13. .NET Framework / ASP.NETのアプリケーション構成ファイル（`Web.config`, `App.config`）
+14. NuGetパッケージのメタデータ定義ファイル（`.nuspec`）
+15. Eclipse IDEのプロジェクト設定（`.project`, `.classpath`）やコードフォーマッタ設定XML
+16. IntelliJ IDEA / JetBrains IDEのプロジェクト・実行構成・コードスタイルXML（`.idea/*.xml`）
+17. Visual Studio Codeの拡張機能マニフェストの一部や言語文法定義（TextMate `.tmLanguage` Plist XML）
+18. Xcode / iOS・macOSアプリのインターフェース定義（Storyboard / XIB XML）
+19. macOS / iOSアプリの情報プロパティリスト（`Info.plist` XML形式）
+20. Windowsアプリ（WPF / UWP / WinUI / MAUI）のUIマークアップ言語XAML
+21. Adobe Flex / Apache RoyaleのUI定義言語MXML
+22. QtフレームワークのUIデザイナーファイル（`.ui` XML）とリソースファイル（`.qrc`）
+23. GTK（Linuxデスクトップアプリ）のUI定義ファイル（Glade / GtkBuilder XML）
+24. Electron / Windowsインストーラー（WiX Toolset）のセットアップ定義XML（`.wxs`）
+25. macOSインストーラーパッケージのディストリビューション定義XML
+26. Jenkinsのジョブ設定ファイル（`config.xml`）およびプラグイン設定XML
+27. JUnit / NUnit / xUnit等のテストフレームワークが出力するテスト結果レポートXML
+28. JaCoCo / Cobertura等のコードカバレッジ計測結果レポートXML
+29. SonarQube / Checkstyle / PMD / SpotBugs等の静的コード解析結果・ルール定義XML
+30. Doxygen / Sandcastle等のソースコードドキュメント生成用設定・出力XML
+31. C#のXMLドキュメントコメント（`/// <summary>`）から生成されるAPIリファレンスXML
+32. Gitのツール連携や一部のCIパイプライン（Azure DevOps / TeamCity等）のレガシー構成XML
+33. Apache HTTP Serverの一部モジュール設定やTomcatのサーバー設定（`server.xml`, `context.xml`）
+34. WildFly / JBoss / WebLogic / WebSphere等のJavaアプリケーションサーバー設定XML
+35. ActiveMQ / RabbitMQ / Kafka連携コネクタの一部設定XML
+36. Apache Camelのルーティング定義（Spring XML / Blueprint XML）
+37. MuleSoft（Mule ESB）のインテグレーションフロー定義XML
+38. Talend / Pentaho等のETLツールにおけるデータ変換ジョブ定義XML
+39. Informatica PowerCenterのワークフロー・マッピングエクスポートXML
+40. SSIS（SQL Server Integration Services）のETLパッケージファイル（`.dtsx` XML）
+41. SSRS（SQL Server Reporting Services）のレポート定義ファイル（`.rdl` XML）
+42. SalesforceのメタデータAPI（オブジェクト・項目・フロー・権限セット定義XML）
+43. ServiceNowのアップデートセット（構成変更パッケージ）エクスポートXML
+44. SAP ABAP / UI5（SAPUI5のXML View）の画面定義・データ連携IDoc XML
+45. Oracle BI / Siebel / PeopleSoft等のエンタープライズ製品構成メタデータXML
+46. Robot Framework（テスト自動化）の実行結果出力（`output.xml`）
+47. JMeter（負荷テストツール）のテスト計画ファイル（`.jmx` XML）および結果出力（`.jtl`）
+48. SoapUI / ReadyAPIのAPIテストプロジェクト・モックサービス定義XML
+49. Swagger / WADL（Web Application Description Language）によるAPI記述XML
+50. データベースマイグレーションツール（Liquibase）の変更セット定義（`changelog.xml`）
+
+### 6. 医療・ヘルスケア・ライフサイエンス（251〜300）
+
+1. 医療機関間の診療情報交換標準HL7 v2（XMLエンコーディング）およびHL7 v3電文
+2. 電子カルテ・退院時サマリー・紹介状の臨床文書標準HL7 CDA（Clinical Document Architecture）
+3. 次世代医療情報交換標準HL7 FHIRのXMLリソース表現（Patient, Observation等）
+4. 厚生労働省標準規格の診療情報提供書・退院時サマリーXML（SS-MIX2拡張等）
+5. 特定健診・特定保健指導の電子データ提出フォーマット（メタボ健診XML）
+6. オンライン資格確認・電子処方箋システムにおける処方・調剤情報XML
+7. お薬手帳・調剤薬局システム間の調剤情報連携XML（JAHIS標準）
+8. 臨床検査センターと病院間の検査依頼・検査結果報告XML
+9. 医用画像システム（PACS / DICOM）のStructured Report（SR）XML変換データ
+10. IHE（Integrating the Healthcare Enterprise）における医療連携プロファイルXDSメタデータXML
+11. 医薬品承認申請の国際標準eCTD（Electronic Common Technical Document）バックボーンXML
+12. 医薬品の添付文書情報（PMDA公開の医療用医薬品添付文書XMLデータ）
+13. 治験・臨床試験データの交換標準CDISC ODM（Operational Data Model）XML
+14. 治験データのメタデータ定義CDISC Define-XML
+15. 医療機器のUDI（個体識別表示）データベース（GUDID等）登録XML
+16. 副作用報告（ICSR: 個別症例安全性報告）の国際標準ICH E2B(R3) XML
+17. ゲノム・バイオインフォマティクスデータベース（NCBI GenBank / PubMed / UniProt）のXML出力
+18. タンパク質立体構造データベース（PDB: Protein Data Bank）のPDBML（XML形式）
+19. システム生物学のモデル記述標準SBML（Systems Biology Markup Language）
+20. 細胞・生理学モデリング言語CellML
+21. 化学構造・分子情報表現言語CML（Chemical Markup Language）
+22. 感染症サーベイランス（発生届）の医療機関から保健所への電子報告XML
+23. 予防接種履歴・予診票データの自治体・医療機関間連携XML
+24. 介護保険の介護給付費明細書・ケアプランデータ連携標準XML
+25. 地域医療連携ネットワーク（EHR）における患者同意・診療履歴参照XML
+26. 遠隔医療・オンライン診療システムにおける問診票・バイタルデータ連携XML
+27. 歯科レセプト・歯科診療情報連携の標準XMLデータ
+28. 健診機関から企業・健康保険組合への定期健康診断結果報告XML
+29. 医療安全・インシデント報告システムの匿名化事例共有XML
+30. 臓器移植・骨髄バンクのドナー・レシピエント適合検索データ連携XML
+31. 救急医療情報システムにおける搬送先病院の受入可否・処置情報連携XML
+32. 病院内の給食・栄養管理システムと電子カルテ間の食事オーダー連携XML
+33. 手術室管理システムにおける使用材料・インプラントロット番号記録XML
+34. 放射線治療計画システム（DICOM-RT）の線量・照射計画メタデータXML
+35. 病理診断システムにおける検体・診断レポート連携XML
+36. 医療費助成（難病・小児慢性特定疾病等）の臨床調査個人票データXML
+37. ドラッグストア・調剤薬局のOTC医薬品データベース（JAPIC等）XML
+38. 看護支援システムにおける看護計画・クリニカルパス標準テンプレートXML
+39. 病院経営分析（DPCデータ・病院指標公開用）の構造化メタデータXML
+40. 医療機器のメンテナンス・点検履歴管理システム連携XML
+41. 動物病院・獣医療における電子カルテ・マイクロチップ登録連携XML
+42. 食品安全・HACCP管理記録の検査機関・自治体向け報告XML
+43. 献血・血液製剤のトレーサビリティ・在庫管理システム連携XML
+44. リハビリテーション実施計画書・評価データのシステム間連携XML
+45. メンタルヘルス・ストレスチェック実施結果の集団分析データXML
+46. 体外診断用医薬品の性能・添付文書データ連携XML
+47. 医療用ガスの配送・ボンベ追跡管理システム連携XML
+48. 滅菌供給部門（中材）の滅菌工程・トレーサビリティ記録XML
+49. 臨床研究登録システム（jRCT / ClinicalTrials.gov）の試験情報公開XML
+50. 災害派遣医療チーム（DMAT）の広域災害救急医療情報システム（EMIS）連携XML
+
+### 7. グラフィック・3D・地図・GIS・CAD（301〜350）
+
+1. Webサイトやアイコンで使われるベクター画像フォーマットSVG（Scalable Vector Graphics）
+2. Google Earth / Google マップで地理データ・ルート・ピンを表示するKML（Keyhole Markup Language）
+3. GPS機器・ランニングアプリ（Garmin / Strava / YAMAP等）のトラックログ標準GPX
+4. サイクルコンピュータ・フィットネス機器のトレーニングデータ標準TCX（Training Center XML）
+5. 地理空間情報の国際標準GML（Geography Markup Language）
+6. 3D都市モデル（PLATEAU等）の国際標準CityGML
+7. OpenStreetMap（OSM）の地図データダンプ・編集APIの標準OSM XML
+8. 3Dモデルのデジタルアセット交換標準COLLADA（`.dae`）
+9. Web・VR向け3Dグラフィックス標準X3D
+10. 建築・BIM（Building Information Modeling）のデータ交換標準ifcXML（IFCのXML形式）
+11. 国土交通省の電子納品（CALS/EC）における工事完成図書・測量データXML
+12. 土木・建設分野の設計データ交換標準LandXML（地形・道路・区画データ）
+13. 建築エネルギーシミュレーション（EnergyPlus / gbXML: Green Building XML）データ
+14. GISソフト（QGIS / ArcGIS）のプロジェクトファイル（`.qgs`）やスタイル定義（SLD: Styled Layer Descriptor）
+15. Web地図タイル配信（WMTS）や地図サービス（WMS / WFS）のGetCapabilities応答XML
+16. 気象庁防災情報XML（地震速報・津波警報・気象警報・台風情報の配信電文）
+17. 航空気象情報（IWXXM: ICAO Meteorological Information Exchange Model）XML
+18. 海洋・航海電子海図（S-100 / S-102等のIHO標準）のメタデータ・カタログXML
+19. ハザードマップ・洪水浸水想定区域データの国土数値情報GML / XML
+20. 自治体・国土地理院の基盤地図情報（JPGIS準拠GML）データ
+21. 3Dプリンタ用造形データフォーマット3MF（3D Manufacturing Format）のモデルXML
+22. 3Dプリンタ用ファイル形式AMF（Additive Manufacturing File Format）XML
+23. Adobe Illustrator / Inkscape等におけるSVGのレイヤー・パス編集データ
+24. 図表作成ツール（draw.io / diagrams.net）のダイアグラム保存形式（`.drawio` XML）
+25. マインドマップツール（FreeMind / XMind等）のマップ構造XML
+26. 電子回路設計（EDA / KiCad / Eagle）の回路図・基板レイアウト・部品ライブラリXML
+27. 工業製品データ交換標準ISO 10303（STEP）のXML表現（STEP-XML）
+28. 自動車・航空機設計におけるPLM（製品ライフサイクル管理）のPLMXML
+29. 測量機器（トータルステーション・GNSS）の観測データ交換XML
+30. ドローン空撮・点群データのフライトプラン（KML / WPML）およびメタデータXML
+31. 屋内地図・商業施設フロアマップの標準フォーマットIMDF（Indoor Mapping Data Format）関連XML
+32. 交通信号制御・高度道路交通システム（ITS）の道路ネットワークXML
+33. 鉄道のダイヤグラム・路線配線データ交換標準railML
+34. 電力・ガス・水道インフラの設備台帳・管路図GISデータXML
+35. 森林・林業GISにおける林班・樹種・境界データGML
+36. 文化財・遺跡の3D計測アーカイブメタデータXML
+37. 気象レーダー・アメダス観測データのXML配信フォーマット
+38. 火山噴火警報・降灰予報の防災情報XML
+39. 河川水位・ダム放流情報のリアルタイム監視XMLフィード
+40. 道路交通情報（JARTIC等）の渋滞・規制情報XML
+41. 都市計画・用途地域・建築確認申請図書の電子データXML
+42. 不動産登記・地図（公図）データの法務省公開XML
+43. 衛星画像・リモートセンシングデータの撮影メタデータ（ISO 19115 / 19139 XML）
+44. 天文観測データ・星表データの交換標準VOTable（Virtual Observatory Table XML）
+45. 地震計ネットワークの波形・観測点メタデータStationXML / QuakeML
+46. 航空機の飛行計画・ノータム（NOTAM）情報のAIXM（Aeronautical Information Exchange Model）XML
+47. 船舶の航行計画・ポートステートコントロール連携XML
+48. 公園・街路樹管理システムのGIS台帳エクスポートXML
+49. 太陽光発電・風力発電の適地選定シミュレーション用日射・地形XML
+50. 3Dアニメーション・映像制作（VFX）のシーン構成・カメラトラック交換XML
+
+### 8. 流通・小売・物流・製造・EC（351〜400）
+
+1. 流通BMS（ビジネスメッセージスタンダード）の受発注・出荷・検品XML電文
+2. 国際標準の流通EDIであるGS1 XML（発注・出荷案内・請求メッセージ）
+3. ロゼッタネット（RosettaNet PIP）による半導体・電子部品業界のB2B取引XML
+4. 自動車業界のサプライチェーン標準JAMA / JAPIA・AIAG XML電文
+5. 航空宇宙・防衛産業の部品調達・技術文書標準S1000D / ATA Spec 2000 XML
+6. 倉庫管理システム（WMS）とERP間の入庫指示・出庫実績連携XML
+7. 輸配送管理システム（TMS）の配車計画・送り状データ連携XML
+8. 国際航空貨物（IATA Cargo-XML）の航空運送状（e-AWB）・マニフェスト電文
+9. 国際海上コンテナ輸送の船積み指図（S/I）・B/Lデータ連携XML
+10. 製造実行システム（MES）とERP間の製造指図・実績連携標準ISA-95（B2MML XML）
+11. 工作機械・産業用ロボットの稼働状態監視標準MTConnectのXMLストリーム
+12. 表面実装機（SMT）・電子基板製造ラインの設備間連携IPC-2581 / CAMX XML
+13. 食品・農産物のトレーサビリティ（生産履歴・ロット追跡）データ交換XML
+14. アパレル業界の色彩・サイズ・タグ情報連携XML
+15. 書籍・出版流通（取次・書店・出版社間）の書誌・注文情報ONIX for Books XML
+16. 音楽・映像パッケージ流通のメタデータ標準DDEX（Digital Data Exchange）XML
+17. 楽天市場・Amazon・Yahoo!ショッピング等のモールAPI商品登録・受注取得XML
+18. POSレジシステムと本部システム間の売上ジャーナル・マスタ配信XML
+19. 電子棚札（ESL）システムへの商品名・価格表示更新指示XML
+20. 自動倉庫・マテハン機器（AGV・ピッキングロボット）への搬送指示XML
+21. 品質検査成績書（ミルシート・検査証）のメーカー・顧客間データ連携XML
+22. 化学物質管理（RoHS / REACH / chemSHERPA）の製品含有化学物質情報XML
+23. 部品表（BOM: Bill of Materials）の設計部門と製造部門間の連携XML
+24. 修理・アフターサービス部門の保守部品手配・修理履歴連携XML
+25. レンタル・リース機器の入出庫・メンテナンス履歴管理XML
+26. コールドチェーン（低温物流）の温度ログ・逸脱アラート連携XML
+27. 宅配ロッカー・コンビニ受取の荷物預入・受取完了通知XML
+28. 免税店（Tax-Free）の購入記録情報の国税庁送信XML電文
+29. 医薬品卸と病院・薬局間の発注・納品・ロット・有効期限連携XML
+30. 建設資材・生コンクリートの配合計画・納入伝票データXML
+31. 電力・エネルギー取引（JEPX等）の入札・約定データ連携XML
+32. スマートメーターの検針値・デマンドレスポンス制御信号（OpenADR 2.0 XML）
+33. 太陽光・蓄電池システムの遠隔監視・発電実績レポートXML
+34. 廃棄物管理・電子マニフェスト（JWNET）のシステム間連携XML
+35. 農協・市場間の青果物・水産物セリ結果・入荷予定データXML
+36. 酒類販売の酒税申告・製造数量報告データXML
+37. 家電リサイクル券の回収・引渡管理システム連携XML
+38. レンタルビデオ・コミックレンタルの店舗間在庫移動・返却データXML
+39. クリーニング工場と取次店舗間の預かり品・仕上がり管理XML
+40. 自動販売機オペレーターの補充計画・売上データ収集XML
+41. ガソリンスタンドのPOS・カード決済・タンク在庫管理連携XML
+42. 調剤薬局の自動分包機・ピッキングマシンへの処方データ連携XML
+43. 印刷工場のプリプレス・印刷機制御標準JDF（Job Definition Format）XML
+44. 包装・パッケージ設計（CAD）の構造データ連携XML
+45. 展示会・見本市の来場者バッジスキャン・リード情報エクスポートXML
+46. 商業施設のテナント売上報告・精算システム連携XML
+47. 観光施設・テーマパークのチケット発券・ゲート通過実績連携XML
+48. 駐車場精算機と管理センター間の入出庫・売上データ連携XML
+49. コインランドリー機器の稼働状況・売上集計クラウド連携XML
+50. 企業のCSR・サプライチェーン排出量（Scope 3）算定データ収集XML
+
+### 9. 行政・公共・交通・旅行・エンタメ・その他（401〜500）
+
+1. マイナポータルAPIにおける自己情報取得（医療費・薬剤・税・年金情報）XML
+2. 自治体中間サーバー・情報提供ネットワークシステム間の特定個人情報照会XML
+3. 電子申請システム（e-Gov電子申請・ぴったりサービス）の申請書データXML
+4. 戸籍・住民票・印鑑証明のコンビニ交付システム連携XML
+5. 社会保険・雇用保険の電子申請（離職票・資格取得届等）CSV / XMLデータ
+6. 公共調達・電子入札システム（CALS/EC）の入札書・仕様書XML
+7. 警察・消防の指令システムと車両端末間の出動指令・動態情報XML
+8. 自治体の防災行政無線・J-ALERT（全国瞬時警報システム）受信電文XML
+9. 選挙管理委員会の開票速報システムから報道機関への配信XML
+10. 裁判所の民事裁判書類電子提出システム（mints）のメタデータXML
+11. 統計局（e-Stat）の政府統計データAPIにおけるXML形式レスポンス
+12. 観光庁・自治体の観光施設・イベントオープンデータXML
+13. 公共交通オープンデータ（GTFSリアルタイムの補助メタデータやNeTEx / SIRI XML）
+14. 欧州・国際標準の公共交通運行情報連携SIRI（Service Interface for Real Time Information）XML
+15. 鉄道・バスの時刻表・運賃データ交換標準NeTEx（Network Timetable Exchange）XML
+16. 航空業界の予約・発券・運賃連携標準IATA NDC（New Distribution Capability）XML
+17. 旅行業界のホテル・レンタカー・ツアー予約標準OTA（OpenTravel Alliance）XML
+18. ホテル管理システム（PMS）とサイトコントローラー（手間いらず・ねっぱん等）間の在庫・予約連携XML
+19. 鉄道の指定席予約・発券システム（MARS等）と旅行会社端末間の連携電文XML
+20. 高速道路のETC利用照会サービス明細ダウンロードXML
+21. カーナビゲーションシステムの地点登録・ルート転送データ（KML / GPX / XML）
+22. 航空管制・フライトシミュレータ（MSFS / X-Plane）のフライトプラン（`.pln` XML）
+23. 鉄道運転シミュレータの路線・車両・ダイヤ定義XML
+24. 音楽制作ソフト（DAW・楽譜作成ソフト：Finale / Sibelius / MuseScore）の楽譜交換標準MusicXML
+25. DJソフトウェア（rekordbox / Serato / Traktor）のプレイリスト・キューポイント・波形データXML
+26. 映像編集ソフト（Premiere Pro / Final Cut Pro / DaVinci Resolve）のタイムライン交換FCPXML / XML
+27. 放送局の番組表（EPG: 電子番組ガイド）メタデータ配信XML（TV-Anytime等）
+28. 映画館のデジタルシネマパッケージ（DCP）のCPL（Composition Playlist）XML
+29. ゲームエンジン（Unity / Unreal / Godot等）のUI・ローカライズ・セーブデータ・アセット定義XML
+30. オンラインゲームのアイテムテーブル・クエスト設定・サーバー設定XML
+31. ボードゲーム・TRPGツールのキャラクターシート・ダイスロールログエクスポートXML
+32. 写真管理ソフト（Adobe Lightroom等）の現像パラメータ・メタデータサイドカー（XMP: Extensible Metadata Platform）
+33. JPEG / PNG / PDF / MP4ファイル内部に埋め込まれるAdobe XMPメタデータXML
+34. デジタルカメラの撮影設定プロファイル・レンズ補正データXML
+35. 3Dプリンタスライサーソフト（Cura / PrusaSlicer等）の印刷プロファイルXML
+36. スマートホーム・ビルオートメーション（KNX / BACnet Web Services）の機器制御XML
+37. 家電制御プロトコルECHONET LiteのWeb API・クラウド連携XML
+38. 産業用IoTプラットフォームにおけるセンサーデバイス定義・テレメトリXML
+439.気象観測所・環境モニタリング（大気汚染・PM2.5・放射線量）の公開データXML
+39. 水道・下水道の遠隔監視テレメータデータ連携XML
+40. 農業ICT（スマート農業）における土壌センサー・ハウス環境制御データXML
+41. 畜産・酪農管理システムにおける個体識別・搾乳データ連携XML
+42. 漁業・水産資源管理における漁獲報告・船位監視（VMS）データXML
+43. スポーツ競技（陸上・水泳・サッカー・野球等）の公式記録・リアルタイムスコア配信XML
+44. オリンピック・国際大会の公式結果配信システム（ODF: Olympic Data Feed）XML
+45. ゴルフ場のスコア管理・ハンディキャップ計算システム連携XML
+46. マラソン・トレイルランニング大会のICチップ計測通過タイム配信XML
+47. 競馬・競輪・ボートレースのオッズ・出走表・レース結果配信XML
+48. 宝くじ・スポーツ振興くじの当選番号・払戻金配信XML
+49. 図書館の相互貸借（ILL）システム間のリクエスト・発送通知XML
+50. 大学のシラバス（講義要項）データベースの公開・連携XML
+51. 奨学金（日本学生支援機構等）の申込・在籍報告データ連携XML
+52. 企業の健康保険組合における被保険者資格取得・喪失届データXML
+53. 労働基準監督署への36協定・就業規則電子届出データXML
+54. ハローワークへの求人申込・雇用保険手続き連携XML
+55. 商工会議所の原産地証明書発給システム申請データXML
+56. 不動産流通機構（レインズ）の物件登録・図面連携XML
+57. マンション管理組合の会計・修繕履歴データ標準XML
+58. 葬儀・霊園管理システムにおける火葬場予約・埋葬許可連携XML
+59. 結婚式場の招待客リスト・席次表・引き出物発注連携XML
+60. 飲食店のモバイルオーダー・キッチンプリンタ（KDS）への調理指示XML
+61. カラオケ機器の楽曲配信・ランキング・採点結果クラウド連携XML
+62. アミューズメント施設（アーケードゲーム）のプレイヤーカードデータ連携XML
+63. フィットネスクラブの体組成計測定結果・トレーニング履歴連携XML
+64. ゴルフシミュレータの弾道測定データエクスポートXML
+65. 電子楽器（シンセサイザー・電子ドラム）の音色パッチ・キット設定XML
+66. 照明制御（DMX /舞台照明コンソール）のショーファイル・フィクスチャ定義XML
+67. 音響機器（デジタルミキサー・DSP）のシーンメモリ・ルーティング設定XML
+68. プラネタリウム投影機の星空データ・番組制御スクリプトXML
+69. 科学館・博物館の音声ガイド端末コンテンツパッケージXML
+70. 翻訳ペン・電子辞書の辞書データビルド用構造化XML
+71. 点字翻訳ソフトの点字データ変換中間フォーマットXML
+72. 手話アニメーション生成システムの動作記述言語SiGML（Signing Gesture Markup Language）
+73. 楽譜・タブ譜共有サイト（Guitar Pro等）の楽譜データフォーマット（`.gp` 内部XML）
+74. 鉄道模型（DCC制御）のデコーダ定義ファイル（JMRI DecoderPro XML）
+75. アマチュア無線の交信ログ（ADIF XML / Cabrillo変換用）交換データ
+76. 気象衛星ひまわり等の観測プロダクトメタデータXML
+77. 宇宙開発（NASA / JAXA）のテレメトリ・コマンド定義標準XTCE（XML Telemetric and Command Exchange）
+78. 人工衛星の軌道要素・観測スケジュール連携XML
+79. 海洋調査船のCTD（水温・塩分・水深）観測データアーカイブXML
+80. 動物園・水族館の個体管理システム（ZIMS）データ連携XML
+81. 植物園・標本館の押し葉標本データベース（ABCDスキーマ）XML
+82. 地質調査所のボーリング柱状図・地質図データXML
+83. 文化財保護の史跡・埋蔵文化財包蔵地台帳XML
+84. 自治体広報紙・議会だよりの音声読み上げ用テキスト構造化XML
+85. 災害ボランティアセンターのニーズ・マッチング管理データXML
+86. フードバンクの在庫・寄付食品・配布先マッチング連携XML
+87. 地域通貨・プレミアム付商品券の加盟店精算データXML
+88. カーシェアリング・レンタサイクルのステーション空き状況配信XML
+89. EV（電気自動車）充電スタンドの満空情報・課金データ連携（OCPP XMLモード等）
+90. 駐車場予約サービスの入庫認証・精算連携XML
+91. コワーキングスペースの会議室予約・スマートロック解錠連携XML
+92. 宅配ボックスの暗証番号通知・荷物追跡API電文XML
+93. 引越し一括見積もりサイトから各引越し業者システムへの顧客・荷物情報連携XML
+94. リフォーム・工務店の積算・見積システムと建材メーカーカタログ間の連携XML
+95. 冠婚葬祭互助会の契約・積立・施行管理システム連携XML
+96. 学習塾・予備校の模試成績データ・志望校判定システム連携XML
+97. 自動車教習所の技能予約・学科試験システム連携XML
+98. 人材派遣会社の勤怠・請求データと派遣先システム間の連携XML
+99. エンタープライズ企業のレガシー基幹システムと最新クラウド（AWS / Azure等）を結ぶAPI変換ゲートウェイ電文

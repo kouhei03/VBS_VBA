@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Whois_RDAP_XML xmlns="urn:example:xml-service:092" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>092-02-092</serviceId><title>Whois - RDAP移行期のドメインレジストリバッチ処理XML</title><category>認証・セキュリティ・ID管理・クラウド基盤（51〜100）</category><section>02</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>Whois - RDAP移行期のドメインレジストリバッチ処理XML</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>Whois - RDAP移行期のドメインレジストリバッチ処理XML</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/whois_rdap_xml"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>whois_rdap_xml-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</Whois_RDAP_XML>

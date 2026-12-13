@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JPEG_PNG_PDF_MP4_Adobe_XMP_XML xmlns="urn:example:xml-service:433" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>433-09-433</serviceId><title>JPEG - PNG - PDF - MP4ファイル内部に埋め込まれるAdobe XMPメタデータXML</title><category>行政・公共・交通・旅行・エンタメ・その他（401〜500）</category><section>09</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>JPEG - PNG - PDF - MP4ファイル内部に埋め込まれるAdobe XMPメタデータXML</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>JPEG - PNG - PDF - MP4ファイル内部に埋め込まれるAdobe XMPメタデータXML</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/jpeg_png_pdf_mp4_adobe_xmp_xml"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>jpeg_png_pdf_mp4_adobe_xmp_xml-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</JPEG_PNG_PDF_MP4_Adobe_XMP_XML>

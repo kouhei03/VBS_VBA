@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<planetariumShow xmlns="urn:example:planetarium:show:1.0" version="1.0" language="ja-JP">
+  <metadata>
+    <showId>SHOW-2026-WINTER-001</showId>
+    <title>冬の夜空と北天の星座案内</title>
+    <author>Planetarium Operations</author>
+    <createdAt>2026-12-13T14:00:00+09:00</createdAt>
+    <domeDiameterMeters>18.0</domeDiameterMeters>
+  </metadata>
+  <skyData>
+    <location name="Tokyo Dome Observatory">
+      <latitude unit="deg">35.6895</latitude>
+      <longitude unit="deg">139.6917</longitude>
+      <elevationMeters>40.0</elevationMeters>
+      <timezone>+09:00</timezone>
+    </location>
+    <observationTime>
+      <initialDatetime>2026-12-20T21:00:00+09:00</initialDatetime>
+      <timeFlowRate multiplier="1.0" mode="realtime"/>
+    </observationTime>
+    <starCatalog name="Hipparcos-Subset" magnitudeLimit="6.5">
+      <star id="HIP-32349" name="シリウス" constellation="CMa" magnitude="-1.46">
+        <coordinates system="equatorial"><raHours>6.7525</raHours><decDeg>-16.7161</decDeg></coordinates>
+        <color rgb="#CAD8FF"/>
+      </star>
+      <star id="HIP-27989" name="ベテルギウス" constellation="Ori" magnitude="0.50">
+        <coordinates system="equatorial"><raHours>5.9195</raHours><decDeg>7.4071</decDeg></coordinates>
+        <color rgb="#FFB870"/>
+      </star>
+    </starCatalog>
+    <overlays>
+      <overlay id="ov-constellation-lines" type="constellation_lines" enabled="false" opacity="0.7" color="#66CCFF"/>
+      <overlay id="ov-constellation-art" type="constellation_art" enabled="false" opacity="0.4"/>
+      <overlay id="ov-ecliptic" type="coordinate_grid" gridType="ecliptic" enabled="false" opacity="0.5" color="#FFCC66"/>
+    </overlays>
+  </skyData>
+  <controlScript onError="safe_hold">
+    <scene id="scene-01" name="開場〜星空点灯">
+      <cue timeOffsetSec="0.0" action="lighting.set"><target zone="cove_light"/><params level="0.0" durationSec="4.0" curve="easeInOut"/></cue>
+      <cue timeOffsetSec="2.0" action="audio.play"><target channel="bgm"/><params trackId="BGM_NIGHT_SKY_01" volume="0.35" fadeInSec="3.0" loop="true"/></cue>
+      <cue timeOffsetSec="4.0" action="projector.starfield.set"><target system="optical_starball"/><params brightness="0.85" fadeInSec="3.0"/></cue>
+      <cue timeOffsetSec="8.0" action="audio.play"><target channel="narration"/><params trackId="NAR_001_INTRO" volume="1.0"/></cue>
+    </scene>
+    <scene id="scene-02" name="オリオン座と冬のダイヤモンド">
+      <cue timeOffsetSec="0.0" action="projector.overlay.set"><target overlayId="ov-constellation-lines"/><params enabled="true" fadeInSec="1.5"/></cue>
+      <cue timeOffsetSec="2.0" action="projector.camera.pan"><target azimuthDeg="180.0" altitudeDeg="45.0" fovDeg="90.0" durationSec="4.0"/></cue>
+      <cue timeOffsetSec="10.0" action="sky.time.rate"><params multiplier="300.0" mode="accelerated" durationSec="6.0"/></cue>
+      <cue timeOffsetSec="16.0" action="sky.time.rate"><params multiplier="1.0" mode="realtime"/></cue>
+    </scene>
+    <scene id="scene-03" name="エンディング">
+      <cue timeOffsetSec="0.0" action="projector.overlay.set"><target overlayId="ov-constellation-lines"/><params enabled="false" fadeInSec="1.5"/></cue>
+      <cue timeOffsetSec="2.0" action="audio.stop"><target channel="bgm"/><params fadeOutSec="4.0"/></cue>
+      <cue timeOffsetSec="3.0" action="lighting.set"><target zone="cove_light"/><params level="0.8" durationSec="4.0"/></cue>
+    </scene>
+  </controlScript>
+</planetariumShow>

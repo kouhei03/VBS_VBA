@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VMS_XML xmlns="urn:example:xml-service:443" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>443-09-443</serviceId><title>漁業・水産資源管理における漁獲報告・船位監視（VMS）データXML</title><category>行政・公共・交通・旅行・エンタメ・その他（401〜500）</category><section>09</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>漁業・水産資源管理における漁獲報告・船位監視（VMS）データXML</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>漁業・水産資源管理における漁獲報告・船位監視（VMS）データXML</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/vms_xml"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>vms_xml-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</VMS_XML>

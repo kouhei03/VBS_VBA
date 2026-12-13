@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns="http://www.rssboard.org/rss-specification" version="2.0">
+  <channel>
+    <title>ブログやニュースサイトの更新情報を配信するRSSフィード（RSS 2.0）</title><link>https://example.com/</link><description>ブログやニュースサイトの更新情報を配信するRSSフィード（RSS 2.0）の更新情報</description>
+    <language>ja</language><lastBuildDate>Sun, 13 Dec 2026 05:07:00 GMT</lastBuildDate>
+    <item><title>最新の更新</title><link>https://example.com/updates/1</link><guid isPermaLink="true">https://example.com/updates/1</guid><pubDate>Sun, 13 Dec 2026 05:07:00 GMT</pubDate><description>配信する最新情報です。</description></item>
+  </channel>
+</rss>

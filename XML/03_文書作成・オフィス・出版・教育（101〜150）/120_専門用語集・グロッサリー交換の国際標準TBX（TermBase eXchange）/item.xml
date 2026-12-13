@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TBX_TermBase_eXchange xmlns="urn:example:xml-service:120" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>120-03-120</serviceId><title>専門用語集・グロッサリー交換の国際標準TBX（TermBase eXchange）</title><category>文書作成・オフィス・出版・教育（101〜150）</category><section>03</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>専門用語集・グロッサリー交換の国際標準TBX（TermBase eXchange）</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>専門用語集・グロッサリー交換の国際標準TBX（TermBase eXchange）</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/tbx_termbase_exchange"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>tbx_termbase_exchange-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</TBX_TermBase_eXchange>
