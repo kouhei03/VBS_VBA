@@ -81,6 +81,11 @@ def parse_arguments() -> argparse.Namespace:
     )
     parser.add_argument("files", nargs="*", help="読み込むXMLファイル。省略時はカテゴリ全体を対象")
     parser.add_argument(
+        "--directory",
+        type=Path,
+        help="指定ディレクトリ配下のitem.xmlとrss.xmlだけを読み込みます。",
+    )
+    parser.add_argument(
         "--format",
         choices=("json", "summary"),
         default="summary",
@@ -101,7 +106,8 @@ def main() -> int:
     targets = [Path(arg).resolve() for arg in args.files]
 
     if not targets:
-        targets = find_xml_files(category)
+        target_directory = args.directory.resolve() if args.directory else category
+        targets = find_xml_files(target_directory)
 
     documents = []
     failures = []
