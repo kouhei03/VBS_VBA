@@ -77,7 +77,7 @@ def summarize_document(path: Path, root: ET.Element) -> dict:
 
 def parse_arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Web・API・フィードカテゴリのXMLを読み込み、JSONまたは概要を出力します。",
+        description="XMLツリー配下の全カテゴリXMLを読み込み、JSONまたは概要を出力します。",
     )
     parser.add_argument("files", nargs="*", help="読み込むXMLファイル。省略時はカテゴリ全体を対象")
     parser.add_argument(
