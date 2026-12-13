@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 流通・小売・物流・製造・EC（351〜400）に属する「製造実行システム（MES）とERP間の製造指図・実績連携標準ISA-95（B2MML XML）」のサンプルXMLです。
+  入力: MES_ERP_ISA_95_B2MML_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号360のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
+<MES_ERP_ISA_95_B2MML_XML xmlns="urn:example:xml-service:360" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>360-08-360</serviceId><title>製造実行システム（MES）とERP間の製造指図・実績連携標準ISA-95（B2MML XML）</title><category>流通・小売・物流・製造・EC（351〜400）</category><section>08</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>製造実行システム（MES）とERP間の製造指図・実績連携標準ISA-95（B2MML XML）</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>製造実行システム（MES）とERP間の製造指図・実績連携標準ISA-95（B2MML XML）</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/mes_erp_isa_95_b2mml_xml"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>mes_erp_isa_95_b2mml_xml-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</MES_ERP_ISA_95_B2MML_XML>

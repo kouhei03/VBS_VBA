@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: グラフィック・3D・地図・GIS・CAD（301〜350）に属する「工業製品データ交換標準ISO 10303（STEP）のXML表現（STEP-XML）」のサンプルXMLです。
+  入力: ISO_10303_STEP_XML_STEP_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号327のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
+<ISO_10303_STEP_XML_STEP_XML xmlns="urn:example:xml-service:327" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>327-07-327</serviceId><title>工業製品データ交換標準ISO 10303（STEP）のXML表現（STEP-XML）</title><category>グラフィック・3D・地図・GIS・CAD（301〜350）</category><section>07</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>工業製品データ交換標準ISO 10303（STEP）のXML表現（STEP-XML）</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>工業製品データ交換標準ISO 10303（STEP）のXML表現（STEP-XML）</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/iso_10303_step_xml_step_xml"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>iso_10303_step_xml_step_xml-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</ISO_10303_STEP_XML_STEP_XML>

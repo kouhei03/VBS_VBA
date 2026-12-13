@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: ソフトウェア開発・ビルド・設定ファイル（201〜250）に属する「Log4j 2 - Logback（Javaロギングライブラリ）のログ出力設定ファイル（-log4j2.xml-, -logback.xml-）」のサンプルXMLです。
+  入力: Log4j_2_Logback_Java_log4j2_xml_logback_xml要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号212のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
+<Log4j_2_Logback_Java_log4j2_xml_logback_xml xmlns="urn:example:xml-service:212" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>212-05-212</serviceId><title>Log4j 2 - Logback（Javaロギングライブラリ）のログ出力設定ファイル（-log4j2.xml-, -logback.xml-）</title><category>ソフトウェア開発・ビルド・設定ファイル（201〜250）</category><section>05</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>Log4j 2 - Logback（Javaロギングライブラリ）のログ出力設定ファイル（-log4j2.xml-, -logback.xml-）</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>Log4j 2 - Logback（Javaロギングライブラリ）のログ出力設定ファイル（-log4j2.xml-, -logback.xml-）</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/log4j_2_logback_java_log4j2_xml_logback_xml"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>log4j_2_logback_java_log4j2_xml_logback_xml-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</Log4j_2_Logback_Java_log4j2_xml_logback_xml>

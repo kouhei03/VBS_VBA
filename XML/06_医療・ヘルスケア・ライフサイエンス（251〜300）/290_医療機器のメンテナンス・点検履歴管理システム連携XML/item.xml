@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 医療・ヘルスケア・ライフサイエンス（251〜300）に属する「医療機器のメンテナンス・点検履歴管理システム連携XML」のサンプルXMLです。
+  入力: XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号290のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
+<XML xmlns="urn:example:xml-service:290" version="1.0" language="ja-JP">
+  <metadata>
+    <serviceId>290-06-290</serviceId><title>医療機器のメンテナンス・点検履歴管理システム連携XML</title><category>医療・ヘルスケア・ライフサイエンス（251〜300）</category><section>06</section>
+    <createdAt>2026-12-13T05:07:00+09:00</createdAt><status>active</status>
+  </metadata>
+  <serviceDefinition>
+    <name>医療機器のメンテナンス・点検履歴管理システム連携XML</name><transport>XML</transport><encoding>UTF-8</encoding><timezone>Asia/Tokyo</timezone>
+  </serviceDefinition>
+  <schema>
+    <payloadFormat>医療機器のメンテナンス・点検履歴管理システム連携XML</payloadFormat><requiredFields><field name="id" type="string"/><field name="timestamp" type="datetime"/><field name="payload" type="object"/></requiredFields>
+  </schema>
+  <configuration>
+    <endpoint use="https://api.example.com/v1/xml"/><timeoutMs>30000</timeoutMs><retryCount>3</retryCount>
+  </configuration>
+  <request>
+    <id>xml-request-001</id><timestamp>2026-12-13T05:07:00+09:00</timestamp>
+    <parameters><parameter name="mode" value="sample"/><parameter name="language" value="ja-JP"/></parameters>
+  </request>
+  <response>
+    <status code="200">success</status><result><message>処理が正常に完了しました。</message></result>
+  </response>
+  <operations><operation id="create"/><operation id="read"/><operation id="update"/><operation id="delete"/><operation id="validate"/></operations>
+</XML>
