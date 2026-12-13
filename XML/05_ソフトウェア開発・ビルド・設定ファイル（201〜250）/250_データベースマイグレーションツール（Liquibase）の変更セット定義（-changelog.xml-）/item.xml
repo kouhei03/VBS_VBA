@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: ソフトウェア開発・ビルド・設定ファイル（201〜250）に属する「データベースマイグレーションツール（Liquibase）の変更セット定義（-changelog.xml-）」のサンプルXMLです。
+  入力: Liquibase_changelog_xml要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号250のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <Liquibase_changelog_xml xmlns="urn:example:xml-service:250" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>250-05-250</serviceId><title>データベースマイグレーションツール（Liquibase）の変更セット定義（-changelog.xml-）</title><category>ソフトウェア開発・ビルド・設定ファイル（201〜250）</category><section>05</section>

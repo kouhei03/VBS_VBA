@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: Web・API・フィード・メタデータ（1〜50）に属する「旅行比較サイト（スカイスキャナー・トリバゴ等）への空室・料金連携XML」のサンプルXMLです。
+  入力: XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号034のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <XML xmlns="urn:example:xml-service:034" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>034-01-034</serviceId><title>旅行比較サイト（スカイスキャナー・トリバゴ等）への空室・料金連携XML</title><category>Web・API・フィード・メタデータ（1〜50）</category><section>01</section>

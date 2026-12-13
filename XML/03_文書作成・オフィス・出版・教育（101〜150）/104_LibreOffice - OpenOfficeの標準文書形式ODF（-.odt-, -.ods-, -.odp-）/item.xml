@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 文書作成・オフィス・出版・教育（101〜150）に属する「LibreOffice - OpenOfficeの標準文書形式ODF（-.odt-, -.ods-, -.odp-）」のサンプルXMLです。
+  入力: LibreOffice_OpenOffice_ODF_odt_ods_odp要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号104のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <LibreOffice_OpenOffice_ODF_odt_ods_odp xmlns="urn:example:xml-service:104" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>104-03-104</serviceId><title>LibreOffice - OpenOfficeの標準文書形式ODF（-.odt-, -.ods-, -.odp-）</title><category>文書作成・オフィス・出版・教育（101〜150）</category><section>03</section>

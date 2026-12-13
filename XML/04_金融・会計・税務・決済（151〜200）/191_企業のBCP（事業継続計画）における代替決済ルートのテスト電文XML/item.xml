@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 金融・会計・税務・決済（151〜200）に属する「企業のBCP（事業継続計画）における代替決済ルートのテスト電文XML」のサンプルXMLです。
+  入力: BCP_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号191のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <BCP_XML xmlns="urn:example:xml-service:191" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>191-04-191</serviceId><title>企業のBCP（事業継続計画）における代替決済ルートのテスト電文XML</title><category>金融・会計・税務・決済（151〜200）</category><section>04</section>

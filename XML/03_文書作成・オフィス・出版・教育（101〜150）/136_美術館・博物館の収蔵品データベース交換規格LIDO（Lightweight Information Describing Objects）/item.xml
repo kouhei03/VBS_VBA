@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 文書作成・オフィス・出版・教育（101〜150）に属する「美術館・博物館の収蔵品データベース交換規格LIDO（Lightweight Information Describing Objects）」のサンプルXMLです。
+  入力: LIDO_Lightweight_Information_Describing_Objects要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号136のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <LIDO_Lightweight_Information_Describing_Objects xmlns="urn:example:xml-service:136" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>136-03-136</serviceId><title>美術館・博物館の収蔵品データベース交換規格LIDO（Lightweight Information Describing Objects）</title><category>文書作成・オフィス・出版・教育（101〜150）</category><section>03</section>

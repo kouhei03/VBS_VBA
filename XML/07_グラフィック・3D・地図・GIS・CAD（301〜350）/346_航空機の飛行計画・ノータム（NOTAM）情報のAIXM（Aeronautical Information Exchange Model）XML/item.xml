@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: グラフィック・3D・地図・GIS・CAD（301〜350）に属する「航空機の飛行計画・ノータム（NOTAM）情報のAIXM（Aeronautical Information Exchange Model）XML」のサンプルXMLです。
+  入力: NOTAM_AIXM_Aeronautical_Information_Exchange_Model_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号346のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <NOTAM_AIXM_Aeronautical_Information_Exchange_Model_XML xmlns="urn:example:xml-service:346" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>346-07-346</serviceId><title>航空機の飛行計画・ノータム（NOTAM）情報のAIXM（Aeronautical Information Exchange Model）XML</title><category>グラフィック・3D・地図・GIS・CAD（301〜350）</category><section>07</section>

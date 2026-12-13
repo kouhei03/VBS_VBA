@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 行政・公共・交通・旅行・エンタメ・その他（401〜500）に属する「宇宙開発（NASA - JAXA）のテレメトリ・コマンド定義標準XTCE（XML Telemetric and Command Exchange）」のサンプルXMLです。
+  入力: NASA_JAXA_XTCE_XML_Telemetric_and_Command_Exchange要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号478のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <NASA_JAXA_XTCE_XML_Telemetric_and_Command_Exchange xmlns="urn:example:xml-service:478" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>478-09-478</serviceId><title>宇宙開発（NASA - JAXA）のテレメトリ・コマンド定義標準XTCE（XML Telemetric and Command Exchange）</title><category>行政・公共・交通・旅行・エンタメ・その他（401〜500）</category><section>09</section>

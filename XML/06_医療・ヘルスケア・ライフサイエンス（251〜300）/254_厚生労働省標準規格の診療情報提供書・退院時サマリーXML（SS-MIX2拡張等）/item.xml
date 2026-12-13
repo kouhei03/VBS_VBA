@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 医療・ヘルスケア・ライフサイエンス（251〜300）に属する「厚生労働省標準規格の診療情報提供書・退院時サマリーXML（SS-MIX2拡張等）」のサンプルXMLです。
+  入力: XML_SS_MIX2要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号254のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <XML_SS_MIX2 xmlns="urn:example:xml-service:254" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>254-06-254</serviceId><title>厚生労働省標準規格の診療情報提供書・退院時サマリーXML（SS-MIX2拡張等）</title><category>医療・ヘルスケア・ライフサイエンス（251〜300）</category><section>06</section>

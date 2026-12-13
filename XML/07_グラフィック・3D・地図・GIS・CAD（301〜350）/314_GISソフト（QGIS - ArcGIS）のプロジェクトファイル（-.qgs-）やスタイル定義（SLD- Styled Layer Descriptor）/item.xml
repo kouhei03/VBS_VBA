@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: グラフィック・3D・地図・GIS・CAD（301〜350）に属する「GISソフト（QGIS - ArcGIS）のプロジェクトファイル（-.qgs-）やスタイル定義（SLD- Styled Layer Descriptor）」のサンプルXMLです。
+  入力: GIS_QGIS_ArcGIS_qgs_SLD_Styled_Layer_Descriptor要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号314のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <GIS_QGIS_ArcGIS_qgs_SLD_Styled_Layer_Descriptor xmlns="urn:example:xml-service:314" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>314-07-314</serviceId><title>GISソフト（QGIS - ArcGIS）のプロジェクトファイル（-.qgs-）やスタイル定義（SLD- Styled Layer Descriptor）</title><category>グラフィック・3D・地図・GIS・CAD（301〜350）</category><section>07</section>

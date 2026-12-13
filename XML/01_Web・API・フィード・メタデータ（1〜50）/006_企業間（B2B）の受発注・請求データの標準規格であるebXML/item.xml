@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: Web・API・フィード・メタデータ（1〜50）に属する「企業間（B2B）の受発注・請求データの標準規格であるebXML」のサンプルXMLです。
+  入力: B2B_ebXML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号006のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <B2B_ebXML xmlns="urn:example:xml-service:006" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>006-01-006</serviceId><title>企業間（B2B）の受発注・請求データの標準規格であるebXML</title><category>Web・API・フィード・メタデータ（1〜50）</category><section>01</section>

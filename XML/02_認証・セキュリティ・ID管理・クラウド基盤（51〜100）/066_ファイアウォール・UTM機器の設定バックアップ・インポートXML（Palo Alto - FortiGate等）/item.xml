@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 認証・セキュリティ・ID管理・クラウド基盤（51〜100）に属する「ファイアウォール・UTM機器の設定バックアップ・インポートXML（Palo Alto - FortiGate等）」のサンプルXMLです。
+  入力: UTM_XML_Palo_Alto_FortiGate要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号066のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <UTM_XML_Palo_Alto_FortiGate xmlns="urn:example:xml-service:066" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>066-02-066</serviceId><title>ファイアウォール・UTM機器の設定バックアップ・インポートXML（Palo Alto - FortiGate等）</title><category>認証・セキュリティ・ID管理・クラウド基盤（51〜100）</category><section>02</section>

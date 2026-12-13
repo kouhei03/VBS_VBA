@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 行政・公共・交通・旅行・エンタメ・その他（401〜500）に属する「社会保険・雇用保険の電子申請（離職票・資格取得届等）CSV - XMLデータ」のサンプルXMLです。
+  入力: CSV_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号405のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <CSV_XML xmlns="urn:example:xml-service:405" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>405-09-405</serviceId><title>社会保険・雇用保険の電子申請（離職票・資格取得届等）CSV - XMLデータ</title><category>行政・公共・交通・旅行・エンタメ・その他（401〜500）</category><section>09</section>

@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: Web・API・フィード・メタデータ（1〜50）に属する「XML Signature（XML-DSig）による電子文書の改ざん検知・署名付与」のサンプルXMLです。
+  入力: XML_Signature_XML_DSig要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号048のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <XML_Signature_XML_DSig xmlns="urn:example:xml-service:048" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>048-01-048</serviceId><title>XML Signature（XML-DSig）による電子文書の改ざん検知・署名付与</title><category>Web・API・フィード・メタデータ（1〜50）</category><section>01</section>

@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: グラフィック・3D・地図・GIS・CAD（301〜350）に属する「3D都市モデル（PLATEAU等）の国際標準CityGML」のサンプルXMLです。
+  入力: service_3D_PLATEAU_CityGML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号306のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <service_3D_PLATEAU_CityGML xmlns="urn:example:xml-service:306" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>306-07-306</serviceId><title>3D都市モデル（PLATEAU等）の国際標準CityGML</title><category>グラフィック・3D・地図・GIS・CAD（301〜350）</category><section>07</section>

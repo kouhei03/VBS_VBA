@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 文書作成・オフィス・出版・教育（101〜150）に属する「専門用語集・グロッサリー交換の国際標準TBX（TermBase eXchange）」のサンプルXMLです。
+  入力: TBX_TermBase_eXchange要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号120のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <TBX_TermBase_eXchange xmlns="urn:example:xml-service:120" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>120-03-120</serviceId><title>専門用語集・グロッサリー交換の国際標準TBX（TermBase eXchange）</title><category>文書作成・オフィス・出版・教育（101〜150）</category><section>03</section>

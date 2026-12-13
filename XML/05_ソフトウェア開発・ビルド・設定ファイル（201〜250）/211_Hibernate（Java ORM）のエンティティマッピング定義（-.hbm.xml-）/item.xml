@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: ソフトウェア開発・ビルド・設定ファイル（201〜250）に属する「Hibernate（Java ORM）のエンティティマッピング定義（-.hbm.xml-）」のサンプルXMLです。
+  入力: Hibernate_Java_ORM_hbm_xml要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号211のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <Hibernate_Java_ORM_hbm_xml xmlns="urn:example:xml-service:211" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>211-05-211</serviceId><title>Hibernate（Java ORM）のエンティティマッピング定義（-.hbm.xml-）</title><category>ソフトウェア開発・ビルド・設定ファイル（201〜250）</category><section>05</section>

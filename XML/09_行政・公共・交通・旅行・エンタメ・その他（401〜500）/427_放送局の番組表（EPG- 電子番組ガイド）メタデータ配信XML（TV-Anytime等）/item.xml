@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 行政・公共・交通・旅行・エンタメ・その他（401〜500）に属する「放送局の番組表（EPG- 電子番組ガイド）メタデータ配信XML（TV-Anytime等）」のサンプルXMLです。
+  入力: EPG_XML_TV_Anytime要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号427のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <EPG_XML_TV_Anytime xmlns="urn:example:xml-service:427" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>427-09-427</serviceId><title>放送局の番組表（EPG- 電子番組ガイド）メタデータ配信XML（TV-Anytime等）</title><category>行政・公共・交通・旅行・エンタメ・その他（401〜500）</category><section>09</section>

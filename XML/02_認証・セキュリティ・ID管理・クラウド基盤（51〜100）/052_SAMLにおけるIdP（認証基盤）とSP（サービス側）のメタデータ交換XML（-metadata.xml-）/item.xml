@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 認証・セキュリティ・ID管理・クラウド基盤（51〜100）に属する「SAMLにおけるIdP（認証基盤）とSP（サービス側）のメタデータ交換XML（-metadata.xml-）」のサンプルXMLです。
+  入力: Response要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号052のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <samlp:Response xmlns:samlp="urn:oasis:names:tc:SAML:2.0:protocol" xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" ID="_response-001" Version="2.0" IssueInstant="2026-12-13T05:07:00Z" Destination="https://sp.example.com/acs">
   <saml:Issuer>https://idp.example.com/metadata</saml:Issuer>
   <samlp:Status><samlp:StatusCode Value="urn:oasis:names:tc:SAML:2.0:status:Success"/></samlp:Status>

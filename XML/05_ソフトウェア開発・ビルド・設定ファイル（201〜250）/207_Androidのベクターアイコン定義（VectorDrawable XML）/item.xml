@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: ソフトウェア開発・ビルド・設定ファイル（201〜250）に属する「Androidのベクターアイコン定義（VectorDrawable XML）」のサンプルXMLです。
+  入力: Android_VectorDrawable_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号207のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <Android_VectorDrawable_XML xmlns="urn:example:xml-service:207" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>207-05-207</serviceId><title>Androidのベクターアイコン定義（VectorDrawable XML）</title><category>ソフトウェア開発・ビルド・設定ファイル（201〜250）</category><section>05</section>

@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 流通・小売・物流・製造・EC（351〜400）に属する「工作機械・産業用ロボットの稼働状態監視標準MTConnectのXMLストリーム」のサンプルXMLです。
+  入力: MTConnect_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号361のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <MTConnect_XML xmlns="urn:example:xml-service:361" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>361-08-361</serviceId><title>工作機械・産業用ロボットの稼働状態監視標準MTConnectのXMLストリーム</title><category>流通・小売・物流・製造・EC（351〜400）</category><section>08</section>

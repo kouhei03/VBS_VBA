@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 金融・会計・税務・決済（151〜200）に属する「金融デリバティブ取引の標準データ形式FpML（Financial products Markup Language）」のサンプルXMLです。
+  入力: FpML_Financial_products_Markup_Language要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号166のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <FpML_Financial_products_Markup_Language xmlns="urn:example:xml-service:166" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>166-04-166</serviceId><title>金融デリバティブ取引の標準データ形式FpML（Financial products Markup Language）</title><category>金融・会計・税務・決済（151〜200）</category><section>04</section>

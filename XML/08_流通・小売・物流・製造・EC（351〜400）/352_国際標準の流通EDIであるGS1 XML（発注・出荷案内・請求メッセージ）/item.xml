@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 流通・小売・物流・製造・EC（351〜400）に属する「国際標準の流通EDIであるGS1 XML（発注・出荷案内・請求メッセージ）」のサンプルXMLです。
+  入力: EDI_GS1_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号352のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <EDI_GS1_XML xmlns="urn:example:xml-service:352" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>352-08-352</serviceId><title>国際標準の流通EDIであるGS1 XML（発注・出荷案内・請求メッセージ）</title><category>流通・小売・物流・製造・EC（351〜400）</category><section>08</section>

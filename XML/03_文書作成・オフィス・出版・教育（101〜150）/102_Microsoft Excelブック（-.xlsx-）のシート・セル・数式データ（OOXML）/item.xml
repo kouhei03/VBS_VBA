@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 文書作成・オフィス・出版・教育（101〜150）に属する「Microsoft Excelブック（-.xlsx-）のシート・セル・数式データ（OOXML）」のサンプルXMLです。
+  入力: Microsoft_Excel_xlsx_OOXML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号102のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <Microsoft_Excel_xlsx_OOXML xmlns="urn:example:xml-service:102" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>102-03-102</serviceId><title>Microsoft Excelブック（-.xlsx-）のシート・セル・数式データ（OOXML）</title><category>文書作成・オフィス・出版・教育（101〜150）</category><section>03</section>

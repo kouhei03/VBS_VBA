@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: Web・API・フィード・メタデータ（1〜50）に属する「Dublin CoreメタデータのXML表現によるデジタルアーカイブ管理」のサンプルXMLです。
+  入力: Dublin_Core_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号023のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <Dublin_Core_XML xmlns="urn:example:xml-service:023" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>023-01-023</serviceId><title>Dublin CoreメタデータのXML表現によるデジタルアーカイブ管理</title><category>Web・API・フィード・メタデータ（1〜50）</category><section>01</section>

@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 医療・ヘルスケア・ライフサイエンス（251〜300）に属する「システム生物学のモデル記述標準SBML（Systems Biology Markup Language）」のサンプルXMLです。
+  入力: SBML_Systems_Biology_Markup_Language要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号269のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <SBML_Systems_Biology_Markup_Language xmlns="urn:example:xml-service:269" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>269-06-269</serviceId><title>システム生物学のモデル記述標準SBML（Systems Biology Markup Language）</title><category>医療・ヘルスケア・ライフサイエンス（251〜300）</category><section>06</section>

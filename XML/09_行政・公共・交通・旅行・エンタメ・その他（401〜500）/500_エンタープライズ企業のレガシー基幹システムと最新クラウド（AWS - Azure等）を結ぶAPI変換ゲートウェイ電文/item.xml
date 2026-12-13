@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 行政・公共・交通・旅行・エンタメ・その他（401〜500）に属する「エンタープライズ企業のレガシー基幹システムと最新クラウド（AWS - Azure等）を結ぶAPI変換ゲートウェイ電文」のサンプルXMLです。
+  入力: AWS_Azure_API要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号500のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <AWS_Azure_API xmlns="urn:example:xml-service:500" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>500-09-500</serviceId><title>エンタープライズ企業のレガシー基幹システムと最新クラウド（AWS - Azure等）を結ぶAPI変換ゲートウェイ電文</title><category>行政・公共・交通・旅行・エンタメ・その他（401〜500）</category><section>09</section>

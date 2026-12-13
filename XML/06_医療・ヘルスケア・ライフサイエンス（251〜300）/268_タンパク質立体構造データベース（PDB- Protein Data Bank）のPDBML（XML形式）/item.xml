@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 医療・ヘルスケア・ライフサイエンス（251〜300）に属する「タンパク質立体構造データベース（PDB- Protein Data Bank）のPDBML（XML形式）」のサンプルXMLです。
+  入力: PDB_Protein_Data_Bank_PDBML_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号268のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <PDB_Protein_Data_Bank_PDBML_XML xmlns="urn:example:xml-service:268" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>268-06-268</serviceId><title>タンパク質立体構造データベース（PDB- Protein Data Bank）のPDBML（XML形式）</title><category>医療・ヘルスケア・ライフサイエンス（251〜300）</category><section>06</section>

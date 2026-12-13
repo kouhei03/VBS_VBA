@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: Web・API・フィード・メタデータ（1〜50）に属する「OData（Open Data Protocol）のAtomPub（XMLベース）データフィード」のサンプルXMLです。
+  入力: feed要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号017のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>OData（Open Data Protocol）のAtomPub（XMLベース）データフィード</title><id>urn:example:feed:001</id><updated>2026-12-13T05:07:00Z</updated><author><name>Example Publisher</name></author>
   <entry><title>更新エントリ</title><id>urn:example:entry:001</id><updated>2026-12-13T05:07:00Z</updated><summary>配信情報のサンプルです。</summary><link href="https://example.com/updates/1" rel="alternate"/></entry>

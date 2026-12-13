@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: Web・API・フィード・メタデータ（1〜50）に属する「REST APIにおけるXML形式レスポンス（-application-xml-）の返却」のサンプルXMLです。
+  入力: REST_API_XML_application_xml要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号007のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <REST_API_XML_application_xml xmlns="urn:example:xml-service:007" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>007-01-007</serviceId><title>REST APIにおけるXML形式レスポンス（-application-xml-）の返却</title><category>Web・API・フィード・メタデータ（1〜50）</category><section>01</section>

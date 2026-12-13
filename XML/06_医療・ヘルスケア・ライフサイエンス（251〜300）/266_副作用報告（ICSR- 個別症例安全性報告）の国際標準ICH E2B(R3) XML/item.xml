@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 医療・ヘルスケア・ライフサイエンス（251〜300）に属する「副作用報告（ICSR- 個別症例安全性報告）の国際標準ICH E2B(R3) XML」のサンプルXMLです。
+  入力: ICSR_ICH_E2B_R3_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号266のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <ICSR_ICH_E2B_R3_XML xmlns="urn:example:xml-service:266" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>266-06-266</serviceId><title>副作用報告（ICSR- 個別症例安全性報告）の国際標準ICH E2B(R3) XML</title><category>医療・ヘルスケア・ライフサイエンス（251〜300）</category><section>06</section>

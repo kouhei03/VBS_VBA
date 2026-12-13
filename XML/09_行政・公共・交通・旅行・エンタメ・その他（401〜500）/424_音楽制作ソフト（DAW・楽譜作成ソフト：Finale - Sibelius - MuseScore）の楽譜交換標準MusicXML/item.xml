@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 行政・公共・交通・旅行・エンタメ・その他（401〜500）に属する「音楽制作ソフト（DAW・楽譜作成ソフト：Finale - Sibelius - MuseScore）の楽譜交換標準MusicXML」のサンプルXMLです。
+  入力: DAW_Finale_Sibelius_MuseScore_MusicXML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号424のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <DAW_Finale_Sibelius_MuseScore_MusicXML xmlns="urn:example:xml-service:424" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>424-09-424</serviceId><title>音楽制作ソフト（DAW・楽譜作成ソフト：Finale - Sibelius - MuseScore）の楽譜交換標準MusicXML</title><category>行政・公共・交通・旅行・エンタメ・その他（401〜500）</category><section>09</section>

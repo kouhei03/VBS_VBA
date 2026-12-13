@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 行政・公共・交通・旅行・エンタメ・その他（401〜500）に属する「JPEG - PNG - PDF - MP4ファイル内部に埋め込まれるAdobe XMPメタデータXML」のサンプルXMLです。
+  入力: JPEG_PNG_PDF_MP4_Adobe_XMP_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号433のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <JPEG_PNG_PDF_MP4_Adobe_XMP_XML xmlns="urn:example:xml-service:433" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>433-09-433</serviceId><title>JPEG - PNG - PDF - MP4ファイル内部に埋め込まれるAdobe XMPメタデータXML</title><category>行政・公共・交通・旅行・エンタメ・その他（401〜500）</category><section>09</section>

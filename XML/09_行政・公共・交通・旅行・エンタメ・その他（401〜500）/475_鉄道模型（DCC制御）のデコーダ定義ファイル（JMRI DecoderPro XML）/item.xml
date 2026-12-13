@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 行政・公共・交通・旅行・エンタメ・その他（401〜500）に属する「鉄道模型（DCC制御）のデコーダ定義ファイル（JMRI DecoderPro XML）」のサンプルXMLです。
+  入力: DCC_JMRI_DecoderPro_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号475のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <DCC_JMRI_DecoderPro_XML xmlns="urn:example:xml-service:475" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>475-09-475</serviceId><title>鉄道模型（DCC制御）のデコーダ定義ファイル（JMRI DecoderPro XML）</title><category>行政・公共・交通・旅行・エンタメ・その他（401〜500）</category><section>09</section>

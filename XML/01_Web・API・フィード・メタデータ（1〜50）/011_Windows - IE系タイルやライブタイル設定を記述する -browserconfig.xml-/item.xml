@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: Web・API・フィード・メタデータ（1〜50）に属する「Windows - IE系タイルやライブタイル設定を記述する -browserconfig.xml-」のサンプルXMLです。
+  入力: Windows_IE_browserconfig_xml要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号011のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <Windows_IE_browserconfig_xml xmlns="urn:example:xml-service:011" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>011-01-011</serviceId><title>Windows - IE系タイルやライブタイル設定を記述する -browserconfig.xml-</title><category>Web・API・フィード・メタデータ（1〜50）</category><section>01</section>

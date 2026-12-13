@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 認証・セキュリティ・ID管理・クラウド基盤（51〜100）に属する「Azure Resource ManagerやStorage Service APIのXMLレスポンス」のサンプルXMLです。
+  入力: Azure_Resource_Manager_Storage_Service_API_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号080のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <Azure_Resource_Manager_Storage_Service_API_XML xmlns="urn:example:xml-service:080" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>080-02-080</serviceId><title>Azure Resource ManagerやStorage Service APIのXMLレスポンス</title><category>認証・セキュリティ・ID管理・クラウド基盤（51〜100）</category><section>02</section>

@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: Web・API・フィード・メタデータ（1〜50）に属する「メッセージブローカー（IBM MQ - ActiveMQ等）で流れるXMLペイロード」のサンプルXMLです。
+  入力: IBM_MQ_ActiveMQ_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号039のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <IBM_MQ_ActiveMQ_XML xmlns="urn:example:xml-service:039" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>039-01-039</serviceId><title>メッセージブローカー（IBM MQ - ActiveMQ等）で流れるXMLペイロード</title><category>Web・API・フィード・メタデータ（1〜50）</category><section>01</section>

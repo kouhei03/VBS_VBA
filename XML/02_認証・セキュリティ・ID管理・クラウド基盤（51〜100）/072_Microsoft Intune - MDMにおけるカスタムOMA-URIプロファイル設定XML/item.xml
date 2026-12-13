@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 認証・セキュリティ・ID管理・クラウド基盤（51〜100）に属する「Microsoft Intune - MDMにおけるカスタムOMA-URIプロファイル設定XML」のサンプルXMLです。
+  入力: Microsoft_Intune_MDM_OMA_URI_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号072のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <Microsoft_Intune_MDM_OMA_URI_XML xmlns="urn:example:xml-service:072" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>072-02-072</serviceId><title>Microsoft Intune - MDMにおけるカスタムOMA-URIプロファイル設定XML</title><category>認証・セキュリティ・ID管理・クラウド基盤（51〜100）</category><section>02</section>

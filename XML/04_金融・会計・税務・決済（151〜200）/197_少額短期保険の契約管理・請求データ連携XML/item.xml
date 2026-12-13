@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 金融・会計・税務・決済（151〜200）に属する「少額短期保険の契約管理・請求データ連携XML」のサンプルXMLです。
+  入力: XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号197のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <XML xmlns="urn:example:xml-service:197" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>197-04-197</serviceId><title>少額短期保険の契約管理・請求データ連携XML</title><category>金融・会計・税務・決済（151〜200）</category><section>04</section>

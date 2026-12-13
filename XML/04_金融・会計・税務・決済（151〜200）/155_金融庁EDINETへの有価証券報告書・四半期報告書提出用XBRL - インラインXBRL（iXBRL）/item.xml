@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 金融・会計・税務・決済（151〜200）に属する「金融庁EDINETへの有価証券報告書・四半期報告書提出用XBRL - インラインXBRL（iXBRL）」のサンプルXMLです。
+  入力: EDINET_XBRL_XBRL_iXBRL要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号155のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <EDINET_XBRL_XBRL_iXBRL xmlns="urn:example:xml-service:155" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>155-04-155</serviceId><title>金融庁EDINETへの有価証券報告書・四半期報告書提出用XBRL - インラインXBRL（iXBRL）</title><category>金融・会計・税務・決済（151〜200）</category><section>04</section>

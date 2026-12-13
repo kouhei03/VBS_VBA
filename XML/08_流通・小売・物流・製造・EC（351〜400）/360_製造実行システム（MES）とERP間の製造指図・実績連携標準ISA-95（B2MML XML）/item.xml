@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 流通・小売・物流・製造・EC（351〜400）に属する「製造実行システム（MES）とERP間の製造指図・実績連携標準ISA-95（B2MML XML）」のサンプルXMLです。
+  入力: MES_ERP_ISA_95_B2MML_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号360のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <MES_ERP_ISA_95_B2MML_XML xmlns="urn:example:xml-service:360" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>360-08-360</serviceId><title>製造実行システム（MES）とERP間の製造指図・実績連携標準ISA-95（B2MML XML）</title><category>流通・小売・物流・製造・EC（351〜400）</category><section>08</section>

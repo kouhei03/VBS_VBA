@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 文書作成・オフィス・出版・教育（101〜150）に属する「新聞社・出版社の記事データベース・組版連携XML」のサンプルXMLです。
+  入力: XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号128のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <XML xmlns="urn:example:xml-service:128" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>128-03-128</serviceId><title>新聞社・出版社の記事データベース・組版連携XML</title><category>文書作成・オフィス・出版・教育（101〜150）</category><section>03</section>

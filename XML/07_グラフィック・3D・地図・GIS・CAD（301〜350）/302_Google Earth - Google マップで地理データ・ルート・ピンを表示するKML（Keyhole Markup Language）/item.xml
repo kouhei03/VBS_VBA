@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: グラフィック・3D・地図・GIS・CAD（301〜350）に属する「Google Earth - Google マップで地理データ・ルート・ピンを表示するKML（Keyhole Markup Language）」のサンプルXMLです。
+  入力: Google_Earth_Google_KML_Keyhole_Markup_Language要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号302のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <Google_Earth_Google_KML_Keyhole_Markup_Language xmlns="urn:example:xml-service:302" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>302-07-302</serviceId><title>Google Earth - Google マップで地理データ・ルート・ピンを表示するKML（Keyhole Markup Language）</title><category>グラフィック・3D・地図・GIS・CAD（301〜350）</category><section>07</section>

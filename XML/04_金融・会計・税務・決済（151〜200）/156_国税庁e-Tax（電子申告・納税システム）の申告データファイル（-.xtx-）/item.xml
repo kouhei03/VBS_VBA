@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 金融・会計・税務・決済（151〜200）に属する「国税庁e-Tax（電子申告・納税システム）の申告データファイル（-.xtx-）」のサンプルXMLです。
+  入力: e_Tax_xtx要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号156のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <e_Tax_xtx xmlns="urn:example:xml-service:156" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>156-04-156</serviceId><title>国税庁e-Tax（電子申告・納税システム）の申告データファイル（-.xtx-）</title><category>金融・会計・税務・決済（151〜200）</category><section>04</section>

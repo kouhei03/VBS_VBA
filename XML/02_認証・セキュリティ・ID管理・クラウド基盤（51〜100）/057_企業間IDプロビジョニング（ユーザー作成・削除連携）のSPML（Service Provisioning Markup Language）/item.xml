@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 認証・セキュリティ・ID管理・クラウド基盤（51〜100）に属する「企業間IDプロビジョニング（ユーザー作成・削除連携）のSPML（Service Provisioning Markup Language）」のサンプルXMLです。
+  入力: ID_SPML_Service_Provisioning_Markup_Language要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号057のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <ID_SPML_Service_Provisioning_Markup_Language xmlns="urn:example:xml-service:057" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>057-02-057</serviceId><title>企業間IDプロビジョニング（ユーザー作成・削除連携）のSPML（Service Provisioning Markup Language）</title><category>認証・セキュリティ・ID管理・クラウド基盤（51〜100）</category><section>02</section>

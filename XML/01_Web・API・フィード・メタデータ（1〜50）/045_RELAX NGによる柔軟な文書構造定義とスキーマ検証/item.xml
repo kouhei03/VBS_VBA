@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: Web・API・フィード・メタデータ（1〜50）に属する「RELAX NGによる柔軟な文書構造定義とスキーマ検証」のサンプルXMLです。
+  入力: RELAX_NG要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号045のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <RELAX_NG xmlns="urn:example:xml-service:045" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>045-01-045</serviceId><title>RELAX NGによる柔軟な文書構造定義とスキーマ検証</title><category>Web・API・フィード・メタデータ（1〜50）</category><section>01</section>

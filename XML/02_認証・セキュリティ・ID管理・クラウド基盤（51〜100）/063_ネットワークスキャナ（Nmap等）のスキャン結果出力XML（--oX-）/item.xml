@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 認証・セキュリティ・ID管理・クラウド基盤（51〜100）に属する「ネットワークスキャナ（Nmap等）のスキャン結果出力XML（－oX-）」のサンプルXMLです。
+  入力: Nmap_XML_oX要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号063のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <Nmap_XML_oX xmlns="urn:example:xml-service:063" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>063-02-063</serviceId><title>ネットワークスキャナ（Nmap等）のスキャン結果出力XML（--oX-）</title><category>認証・セキュリティ・ID管理・クラウド基盤（51〜100）</category><section>02</section>

@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 金融・会計・税務・決済（151〜200）に属する「多国籍企業の国別報告書（CbCR- Country-by-Country Reporting）提出用XML」のサンプルXMLです。
+  入力: CbCR_Country_by_Country_Reporting_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号177のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <CbCR_Country_by_Country_Reporting_XML xmlns="urn:example:xml-service:177" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>177-04-177</serviceId><title>多国籍企業の国別報告書（CbCR- Country-by-Country Reporting）提出用XML</title><category>金融・会計・税務・決済（151〜200）</category><section>04</section>

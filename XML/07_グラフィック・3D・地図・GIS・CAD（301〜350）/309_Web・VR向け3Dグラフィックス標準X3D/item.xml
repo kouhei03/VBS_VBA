@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: グラフィック・3D・地図・GIS・CAD（301〜350）に属する「Web・VR向け3Dグラフィックス標準X3D」のサンプルXMLです。
+  入力: Web_VR_3D_X3D要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号309のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <Web_VR_3D_X3D xmlns="urn:example:xml-service:309" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>309-07-309</serviceId><title>Web・VR向け3Dグラフィックス標準X3D</title><category>グラフィック・3D・地図・GIS・CAD（301〜350）</category><section>07</section>

@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 認証・セキュリティ・ID管理・クラウド基盤（51〜100）に属する「ロードバランサ（F5 BIG-IP等）の仮想サーバー・iRule構成バックアップXML」のサンプルXMLです。
+  入力: F5_BIG_IP_iRule_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号086のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <F5_BIG_IP_iRule_XML xmlns="urn:example:xml-service:086" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>086-02-086</serviceId><title>ロードバランサ（F5 BIG-IP等）の仮想サーバー・iRule構成バックアップXML</title><category>認証・セキュリティ・ID管理・クラウド基盤（51〜100）</category><section>02</section>

@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 認証・セキュリティ・ID管理・クラウド基盤（51〜100）に属する「セキュリティ設定ベンチマーク・コンプライアンス監査のSCAP（XCCDF - OVAL）XML」のサンプルXMLです。
+  入力: SCAP_XCCDF_OVAL_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号062のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <SCAP_XCCDF_OVAL_XML xmlns="urn:example:xml-service:062" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>062-02-062</serviceId><title>セキュリティ設定ベンチマーク・コンプライアンス監査のSCAP（XCCDF - OVAL）XML</title><category>認証・セキュリティ・ID管理・クラウド基盤（51〜100）</category><section>02</section>

@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 行政・公共・交通・旅行・エンタメ・その他（401〜500）に属する「統計局（e-Stat）の政府統計データAPIにおけるXML形式レスポンス」のサンプルXMLです。
+  入力: e_Stat_API_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号411のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <e_Stat_API_XML xmlns="urn:example:xml-service:411" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>411-09-411</serviceId><title>統計局（e-Stat）の政府統計データAPIにおけるXML形式レスポンス</title><category>行政・公共・交通・旅行・エンタメ・その他（401〜500）</category><section>09</section>

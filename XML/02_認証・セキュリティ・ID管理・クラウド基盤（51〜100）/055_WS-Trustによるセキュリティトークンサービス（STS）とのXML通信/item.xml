@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 認証・セキュリティ・ID管理・クラウド基盤（51〜100）に属する「WS-Trustによるセキュリティトークンサービス（STS）とのXML通信」のサンプルXMLです。
+  入力: WS_Trust_STS_XML要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号055のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <WS_Trust_STS_XML xmlns="urn:example:xml-service:055" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>055-02-055</serviceId><title>WS-Trustによるセキュリティトークンサービス（STS）とのXML通信</title><category>認証・セキュリティ・ID管理・クラウド基盤（51〜100）</category><section>02</section>

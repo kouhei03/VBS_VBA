@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  使用方法: XMLパーサーまたは対応サービスでこのファイルを読み込みます。
+  概要: 医療・ヘルスケア・ライフサイエンス（251〜300）に属する「次世代医療情報交換標準HL7 FHIRのXMLリソース表現（Patient, Observation等）」のサンプルXMLです。
+  入力: HL7_FHIR_XML_Patient_Observation要素配下のメタデータ、設定値、リクエスト情報を使用します。
+  出力: 実装側で定義されたサービス要求またはレスポンス形式を生成します。
+  カスタマイズ: 番号253のID、エンドポイント、日時、設定値を実環境に合わせます。
+-->
 <HL7_FHIR_XML_Patient_Observation xmlns="urn:example:xml-service:253" version="1.0" language="ja-JP">
   <metadata>
     <serviceId>253-06-253</serviceId><title>次世代医療情報交換標準HL7 FHIRのXMLリソース表現（Patient, Observation等）</title><category>医療・ヘルスケア・ライフサイエンス（251〜300）</category><section>06</section>
