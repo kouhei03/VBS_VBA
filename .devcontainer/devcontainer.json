@@ -1,0 +1,7 @@
+{
+  "name": "GnuCOBOL",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "vscode"
+}
